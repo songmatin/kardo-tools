@@ -25,7 +25,7 @@ const minOfDay = (ms, s) => (ms - dayStart(s)) / 60000;
 const fmt = m => { if (m == null || isNaN(m)) return '--:--'; let t = Math.round(m); const h = Math.floor(t/60), mm = ((t%60)+60)%60; return String(h % 24).padStart(2,'0') + ':' + String(mm).padStart(2,'0'); };
 const fmtS = m => { const s = Math.round(m*60); const h = Math.floor(s/3600), mm = Math.floor(s%3600/60), ss = s%60; return String(h%24).padStart(2,'0')+':'+String(mm).padStart(2,'0')+':'+String(ss).padStart(2,'0'); };
 const WD = ['日','一','二','三','四','五','六'];
-const dateLabel = s => { const d = new Date(dayStart(s) + JST); return `${+s.slice(4,6)}/${+s.slice(6,8)}（${WD[d.getUTCDay()]}）`; };
+const dateLabel = s => { if (!s) return '—'; const d = new Date(dayStart(s) + JST); return `${+s.slice(4,6)}/${+s.slice(6,8)}（${WD[d.getUTCDay()]}）`; };
 
 /* ---------- 常數 ---------- */
 const LINE_INFO = {
@@ -285,13 +285,14 @@ function drawTrains() {
   for (const tr of S.trains) {
     if (!runsOn(tr, S.refDate) || !S.fTypes.has(tr.type) || (S.fLines.size && !S.fLines.has(tr.line))) continue;
     const ps = trainAt(tr, t); if (!ps) continue;
-    const pp = posAtKm(tr.line, ps.k); if (!pp || !b.contains(pp.p)) continue;
+    const pp = posAtKm(tr.line, ps.k); if (!pp || (!b.contains(pp.p) && S.follow !== tr)) continue;
     const key = tr.no + tr.line; seen.add(key);
     const dl = delayOf(tr), col = TYPE_C[tr.type] || '#444';
     const html = `<div class="train-ico ${dl.src}" style="background:${col}">${esc(tr.no)}${dl.d ? ' +' + dl.d : ''}</div>`;
     let m = trainMarkers.get(key);
     if (!m) { m = L.marker(pp.p, { icon: L.divIcon({ className: '', html, iconSize: [0,0] }), keyboard: false }); m.on('click', () => showTrain(tr)); m.addTo(trainLayer); trainMarkers.set(key, m); m._h = html; }
-    else { m.setLatLng(pp.p); if (m._h !== html) { m.setIcon(L.divIcon({ className: '', html, iconSize: [0,0] })); m._h = html; } }
+    if (S.follow === tr) map.panTo(pp.p, { animate: false });
+    if (m._h && m.getLatLng) { m.setLatLng(pp.p); if (m._h !== html) { m.setIcon(L.divIcon({ className: '', html, iconSize: [0,0] })); m._h = html; } }
   }
   for (const [k, m] of trainMarkers) if (!seen.has(k)) { trainLayer.removeLayer(m); trainMarkers.delete(k); }
 }
@@ -302,8 +303,9 @@ function showTrain(tr) {
    <p class="small">${esc(LINE_INFO[tr.line].n)}・${tr.dir === 'down' ? '下行' : '上行'}${tr.orig ? '・始發 ' + esc(tr.orig) : ''}${tr.dest ? '・終點 ' + esc(tr.dest) : ''}</p>
    <p>${statusBadge(dl)}${dl.pos ? ' JR 位置碼 ' + esc(dl.pos) : ''}</p>
    <label class="small">手動延誤修正（分）<input type="number" id="mdl" value="${S.manual[tr.no] ?? ''}" placeholder="例如 3"></label>
-   <div class="btns"><button class="btn pri" id="mdlSave">套用</button><button class="btn" id="mdlClr">清除</button>${tr.tid ? `<a class="btn" href="https://timetable.jr-odekake.net/train-timetable/${encodeURIComponent(tr.tid)}?date=${S.refDate}" target="_blank" rel="noopener">JR 官方列車時刻</a>` : ''}</div>
+   <div class="btns"><button class="btn pri" id="followBtn">${S.follow === tr ? '停止跟隨' : '跟隨這班列車'}</button><button class="btn" id="mdlSave">套用延誤</button><button class="btn" id="mdlClr">清除</button>${tr.tid ? `<a class="btn" href="https://timetable.jr-odekake.net/train-timetable/${encodeURIComponent(tr.tid)}?date=${S.refDate}" target="_blank" rel="noopener">JR 官方列車時刻</a>` : ''}</div>
    <table><tr><th>車站</th><th>時刻（有時刻的停靠站）</th></tr>${rows}</table>`);
+  $('#followBtn').onclick = () => { S.follow = S.follow === tr ? null : tr; closeModal(); if (S.follow) { map.setZoom(Math.max(map.getZoom(), 13)); toast(`跟隨 ${tr.no}（拖曳地圖或再點列車可停止）`); } };
   $('#mdlSave').onclick = () => { const v = $('#mdl').value; if (v === '') delete S.manual[tr.no]; else S.manual[tr.no] = +v; LS.set('manual', S.manual); closeModal(); refresh(); };
   $('#mdlClr').onclick = () => { delete S.manual[tr.no]; LS.set('manual', S.manual); closeModal(); refresh(); };
 }
@@ -314,7 +316,7 @@ const nowMs = () => S.mode === 'live' ? Date.now() : dayStart(S.date) + S.simMin
 const curMin = () => minOfDay(nowMs(), S.date);
 function chooseRefDate() {
   const dates = S.tt?.meta.dates || [];
-  if (dates.includes(S.date)) { S.refDate = S.date; return; }
+  if (!dates.length || dates.includes(S.date)) { S.refDate = S.date; return; }
   // 範圍外：以相同星期的收錄日期作為參考班表
   const wd = new Date(dayStart(S.date) + JST).getUTCDay();
   S.refDate = dates.find(d => new Date(dayStart(d) + JST).getUTCDay() === wd) || dates[0] || null;
@@ -334,7 +336,8 @@ function setMode(m) {
 function tick(ts) {
   const dt = ts - (S.lastTick || ts); S.lastTick = ts;
   if (S.mode === 'sim') { S.simMin += dt/60000 * S.speed; if (S.simMin > 1500) S.simMin = 240; }
-  if (!tick.acc || ts - tick.acc > (S.speed > 5 ? 250 : 1000)) { tick.acc = ts; frame(); }
+  if (!tick.acc || ts - tick.acc > 1000) { tick.acc = ts; frame(); }
+  else if (!tick.tr || ts - tick.tr > 80) { tick.tr = ts; drawTrains(); if (S.mode === 'sim') $('#clock').textContent = fmt(curMin()); }
   requestAnimationFrame(tick);
 }
 function frame() {
@@ -694,6 +697,9 @@ function bindUI() {
   $$('.speed button').forEach(b => b.onclick = () => { S.speed = +b.dataset.sp; $$('.speed button').forEach(x => x.classList.toggle('on', x === b)); if (S.mode === 'live') setMode('sim'); });
   $('#modalClose').onclick = closeModal; $('#modal').onclick = e => { if (e.target.id === 'modal') closeModal(); };
   $('#locBtn').onclick = locate;
+  map.on('dragstart', () => { if (S.follow) { S.follow = null; toast('已停止跟隨'); } });
+  $('#status').onclick = () => { showTab('set'); openSheet('high'); };
+  $('#status').style.cursor = 'pointer';
   addEventListener('resize', layoutBar);
   addEventListener('hashchange', () => { const sp = S.spots.find(s => s.id === location.hash.slice(1)); if (sp && sp !== S.sel) selectSpot(sp); });
   setInterval(() => { const t = $('#tabs .on')?.dataset.tab; if (t === 'trains') renderTrains(); if (t === 'list') renderList(); }, 15000);

@@ -6,5 +6,5 @@ window.SETO_CFG = {
   // JR 西日本列車走行位置代理（Cloudflare Worker，見 worker/jr-proxy.js）。留空時只顯示時刻表推算。
   // 也可在網站「設定」頁輸入，存在本機瀏覽器。
   workerUrl: '',
-  dataVersion: '2026-12-20a'
+  dataVersion: '2026-12-20b'
 };
