@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>瀨戶內鉄景｜Setouchi Rail Photography Map</title>
+<meta name="description" content="瀨戶內鐵道攝影地圖：岡山至廣島的攝影機位、列車通過時間推算、太陽光線分析與列車動態模擬。">
+<meta name="theme-color" content="#0b2f4a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.svg"><link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="bar">
+  <div class="brand"><b>瀨戶內鉄景</b><span>Setouchi Rail Photography Map</span></div>
+  <div class="ctl">
+    <select id="dateSel" aria-label="日期"></select>
+    <button id="modeBtn" class="chip" title="切換即時／模擬">即時</button>
+    <span id="clock" class="clock">--:--</span>
+    <span id="status" class="status">載入中</span>
+  </div>
+  <div class="tl">
+    <input id="timeSlider" type="range" min="240" max="1500" step="1" aria-label="時間軸">
+    <div class="speed" role="group" aria-label="模擬速度">
+      <button data-sp="1" class="on">1×</button><button data-sp="5">5×</button><button data-sp="10">10×</button><button data-sp="60">60×</button>
+    </div>
+  </div>
+</header>
+<main id="app">
+  <section id="mapWrap"><div id="map"></div>
+    <button id="locBtn" class="fab" title="我的位置" aria-label="我的位置">◎</button>
+  </section>
+  <aside id="panel">
+    <div id="handle" aria-label="拖曳面板"><i></i></div>
+    <nav id="tabs">
+      <button data-tab="list" class="on">機位</button>
+      <button data-tab="detail">詳情</button>
+      <button data-tab="best">今日最佳</button>
+      <button data-tab="trains">列車</button>
+      <button data-tab="set">設定</button>
+    </nav>
+    <div id="views">
+      <div id="v-list" class="view on">
+        <input id="q" type="search" placeholder="搜尋機位、車站、路線…" aria-label="搜尋機位">
+        <div id="themeF" class="chips"></div>
+        <div id="lineF" class="chips"></div>
+        <div class="row small"><label><input type="checkbox" id="favOnly"> 只看收藏</label><label><input type="checkbox" id="hideDone"> 隱藏已拍</label><label><input type="checkbox" id="sortNear"> 依距離排序</label></div>
+        <div id="spotList"></div>
+      </div>
+      <div id="v-detail" class="view"><p class="muted">在地圖或列表點選一個機位。</p></div>
+      <div id="v-best" class="view"></div>
+      <div id="v-trains" class="view">
+        <div id="typeF" class="chips"></div>
+        <div id="trainNow"></div>
+      </div>
+      <div id="v-set" class="view"></div>
+    </div>
+  </aside>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="modal" hidden><div class="box"><div id="modalBody"></div><button id="modalClose" class="btn">關閉</button></div></div>
+<script src="config.js"></script>
+<script src="vendor/leaflet.js"></script>
+<script src="vendor/suncalc.js"></script>
+<script src="vendor/Leaflet.GoogleMutant.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

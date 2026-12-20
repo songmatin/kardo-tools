@@ -1,0 +1,4528 @@
+{
+"meta": {
+"version": 1,
+"checked": "2026-12-20",
+"conf": {
+"B": "攝影者位置為公開地標（OSM 可查），列車入鏡依來源描述",
+"C": "候選機位：來源僅提供區間，座標為推定"
+},
+"note": "未取得使用權限的作品僅提供原始連結。標高：國土地理院 標高API（出典：国土地理院）。線形：© OpenStreetMap contributors (ODbL)。"
+},
+"spots": [
+{
+"id": "sy-fukuyama-castle",
+"zh": "福山城 伏見櫓一帶（車站俯瞰）",
+"ja": "福山城 伏見櫓付近",
+"lines": [
+"sanyo",
+"shinkansen"
+],
+"th": [
+"castle",
+"town",
+"high"
+],
+"f": "24–70mm／70–200mm",
+"note": "福山城緊鄰福山站，城內高台可俯看在來線與新幹線月台。官方說明福山站月台也能看到城郭（反向構圖）。",
+"rule": "城址公園開放時間內進入；勿進入管制區、勿攀越石垣。",
+"park": "福山城周邊收費停車場（市營）",
+"conf": "B",
+"coordNote": "攝影者位置取自 伏見櫓 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.48977,
+133.36073
+],
+"tg": [
+34.48934,
+133.36219
+],
+"brg": 109.7,
+"dist": 142,
+"kms": {
+"sanyo": 58.199,
+"shinkansen": 56.522
+},
+"adj": {
+"sanyo": [
+"福山",
+"備後赤坂"
+],
+"shinkansen": [
+"福山",
+"新尾道"
+]
+},
+"elev": 22.6,
+"elevTg": 3.3,
+"dh": 19.3,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_194/area/",
+"title": "JR西日本 Blue Signal 沿線点描 山陽本線 福山〜西条"
+},
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/19_vol_186/area/",
+"title": "JR西日本 Blue Signal 再訪！沿線点描 山陽本線 岡山〜三原"
+},
+{
+"url": "https://www.minnacamera.com/spots/2484",
+"title": "みんなのカメラ 福山城 撮影スポット"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E7%A6%8F%E5%B1%B1%E5%9F%8E%20%E4%BC%8F%E8%A6%8B%E6%AB%93%E4%BB%98%E8%BF%91%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E7%A6%8F%E5%B1%B1%E5%9F%8E%20%E4%BC%8F%E8%A6%8B%E6%AB%93%E4%BB%98%E8%BF%91"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E7%A6%8F%E5%B1%B1%E5%9F%8E%20%E4%BC%8F%E8%A6%8B%E6%AB%93%E4%BB%98%E8%BF%91%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-fukuyama-platform",
+"zh": "福山站新幹線月台（城＋列車）",
+"ja": "福山駅 新幹線ホーム",
+"lines": [
+"shinkansen",
+"sanyo"
+],
+"th": [
+"castle",
+"town"
+],
+"f": "16–35mm／24–70mm",
+"note": "官方介紹「從福山站月台就能看到福山城」，可拍城郭與進站列車同框。需購買入場券。",
+"rule": "月台內禁止使用腳架、勿越過黃線、注意閃光燈。",
+"park": "福山站周邊收費停車場",
+"conf": "C",
+"coordNote": "座標為推定，需現場確認。",
+"ph": [
+34.4894,
+133.3618
+],
+"tg": [
+34.489051,
+133.360086
+],
+"brg": 256.1,
+"dist": 162,
+"kms": {
+"shinkansen": 56.717,
+"sanyo": 58.395
+},
+"adj": {
+"shinkansen": [
+"福山",
+"新尾道"
+],
+"sanyo": [
+"福山",
+"備後赤坂"
+]
+},
+"elev": 3.3,
+"elevTg": 3.3,
+"dh": 0.0,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_194/area/",
+"title": "JR西日本 Blue Signal 沿線点描 山陽本線 福山〜西条"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E7%A6%8F%E5%B1%B1%E9%A7%85%20%E6%96%B0%E5%B9%B9%E7%B7%9A%E3%83%9B%E3%83%BC%E3%83%A0%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E7%A6%8F%E5%B1%B1%E9%A7%85%20%E6%96%B0%E5%B9%B9%E7%B7%9A%E3%83%9B%E3%83%BC%E3%83%A0"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E7%A6%8F%E5%B1%B1%E9%A7%85%20%E6%96%B0%E5%B9%B9%E7%B7%9A%E3%83%9B%E3%83%BC%E3%83%A0%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-ashida",
+"zh": "芦田川橋梁（備後赤坂側）",
+"ja": "芦田川橋梁",
+"lines": [
+"sanyo"
+],
+"th": [
+"river",
+"brg",
+"sun"
+],
+"f": "70–200mm",
+"note": "山陽本線跨越芦田川，河堤視野開闊，下午偏逆光可拍夕陽剪影。位置為候選，需現場確認堤防步道。",
+"rule": "河堤道路注意自行車與車流，勿進入河川管理區域。",
+"park": "附近河川敷公園停車場（未查證）",
+"conf": "C",
+"coordNote": "候選：依來源區間（福山〜備後赤坂）於軌道旁 120m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"福山",
+"備後赤坂"
+],
+"ph": [
+34.485081,
+133.33637
+],
+"tg": [
+34.486126,
+133.336042
+],
+"brg": 345.5,
+"dist": 120,
+"kms": {
+"sanyo": 60.635
+},
+"adj": {
+"sanyo": [
+"福山",
+"備後赤坂"
+]
+},
+"elev": 5.1,
+"elevTg": 7.3,
+"dh": -2.2,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_194/area/",
+"title": "JR西日本 Blue Signal 沿線点描 山陽本線 福山〜西条"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E8%8A%A6%E7%94%B0%E5%B7%9D%E6%A9%8B%E6%A2%81%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E8%8A%A6%E7%94%B0%E5%B7%9D%E6%A9%8B%E6%A2%81"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E8%8A%A6%E7%94%B0%E5%B7%9D%E6%A9%8B%E6%A2%81%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-onomichi-senkoji",
+"zh": "千光寺公園展望台（尾道市街＋山陽本線）",
+"ja": "千光寺公園 頂上展望台 PEAK",
+"lines": [
+"sanyo"
+],
+"th": [
+"high",
+"town",
+"sea",
+"isl"
+],
+"f": "70–200mm／200–400mm（2× 增距）",
+"note": "官方作品「千光寺展望（尾道市街與尾道水道）」區間標示為東尾道〜尾道。山陽本線從山腳穿過市街，可用長焦壓縮屋頂、尾道水道與向島造船起重機。",
+"rule": "公園內禁止無人機；展望台人潮多，腳架請勿占用通道。",
+"park": "千光寺公園駐車場（收費）",
+"conf": "B",
+"coordNote": "攝影者位置取自 千光寺公園 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.41163,
+133.19498
+],
+"tg": [
+34.407854,
+133.19966
+],
+"brg": 134.4,
+"dist": 601,
+"kms": {
+"sanyo": 77.562
+},
+"adj": {
+"sanyo": [
+"東尾道",
+"尾道"
+]
+},
+"elev": 102.7,
+"elevTg": 8.2,
+"dh": 94.5,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_194/area/",
+"title": "JR西日本 Blue Signal 沿線点描 山陽本線 福山〜西条"
+},
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/19_vol_186/area/",
+"title": "JR西日本 Blue Signal 再訪！沿線点描 山陽本線 岡山〜三原"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%8D%83%E5%85%89%E5%AF%BA%E5%85%AC%E5%9C%92%20%E9%A0%82%E4%B8%8A%E5%B1%95%E6%9C%9B%E5%8F%B0%20PEAK%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%8D%83%E5%85%89%E5%AF%BA%E5%85%AC%E5%9C%92%20%E9%A0%82%E4%B8%8A%E5%B1%95%E6%9C%9B%E5%8F%B0%20PEAK"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%8D%83%E5%85%89%E5%AF%BA%E5%85%AC%E5%9C%92%20%E9%A0%82%E4%B8%8A%E5%B1%95%E6%9C%9B%E5%8F%B0%20PEAK%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-onomichi-senkoji-hondo",
+"zh": "千光寺本堂旁（尾道水道俯瞰）",
+"ja": "千光寺 本堂",
+"lines": [
+"sanyo"
+],
+"th": [
+"high",
+"town",
+"sea"
+],
+"f": "24–70mm／70–200mm",
+"note": "官方作品「千光寺本堂眺望」，位於千光寺山中腹，可看到尾道水道、向島與瀨戶內島嶼；山陽本線在畫面下方市街間通過。",
+"rule": "寺院境內，參拜者優先，勿妨礙通行。",
+"park": "千光寺公園駐車場",
+"conf": "B",
+"coordNote": "攝影者位置取自 千光寺 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.41036,
+133.19868
+],
+"tg": [
+34.407787,
+133.199536
+],
+"brg": 164.7,
+"dist": 297,
+"kms": {
+"sanyo": 77.576
+},
+"adj": {
+"sanyo": [
+"東尾道",
+"尾道"
+]
+},
+"elev": 93.2,
+"elevTg": 8.1,
+"dh": 85.1,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_194/area/",
+"title": "JR西日本 Blue Signal 沿線点描 山陽本線 福山〜西条"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%8D%83%E5%85%89%E5%AF%BA%20%E6%9C%AC%E5%A0%82%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%8D%83%E5%85%89%E5%AF%BA%20%E6%9C%AC%E5%A0%82"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%8D%83%E5%85%89%E5%AF%BA%20%E6%9C%AC%E5%A0%82%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-onomichi-tenneiji",
+"zh": "天寧寺 海雲塔（三重塔）俯瞰",
+"ja": "天寧寺 海雲塔",
+"lines": [
+"sanyo"
+],
+"th": [
+"town",
+"high",
+"sea"
+],
+"f": "24–70mm",
+"note": "尾道代表構圖：三重塔與市街、尾道水道。山陽本線位於塔下方市街，列車入鏡需選角度，為候選構圖。",
+"rule": "坂道住宅區，勿進入私人土地、保持安靜。",
+"park": "尾道站周邊收費停車場，步行約 15 分",
+"conf": "B",
+"coordNote": "攝影者位置取自 天寧寺 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.40957,
+133.20081
+],
+"tg": [
+34.408917,
+133.200845
+],
+"brg": 177.4,
+"dist": 73,
+"kms": {
+"sanyo": 77.401
+},
+"adj": {
+"sanyo": [
+"東尾道",
+"尾道"
+]
+},
+"elev": 15.7,
+"elevTg": 9.6,
+"dh": 6.1,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/19_vol_186/area/",
+"title": "JR西日本 Blue Signal 再訪！沿線点描 山陽本線 岡山〜三原"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%A4%A9%E5%AF%A7%E5%AF%BA%20%E6%B5%B7%E9%9B%B2%E5%A1%94%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%A4%A9%E5%AF%A7%E5%AF%BA%20%E6%B5%B7%E9%9B%B2%E5%A1%94"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%A4%A9%E5%AF%A7%E5%AF%BA%20%E6%B5%B7%E9%9B%B2%E5%A1%94%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-onomichi-saikokuji",
+"zh": "西國寺 三重塔周邊",
+"ja": "西國寺 三重塔",
+"lines": [
+"sanyo"
+],
+"th": [
+"town",
+"high"
+],
+"f": "24–70mm／70–200mm",
+"note": "位於尾道市街西側山腰，可俯看市街與山陽本線，列車可見性需現場確認。",
+"rule": "寺院境內禮儀；石階陡。",
+"park": "西國寺參拜者停車場（有限）",
+"conf": "B",
+"coordNote": "攝影者位置取自 西國寺 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.4154,
+133.20319
+],
+"tg": [
+34.412106,
+133.204141
+],
+"brg": 166.6,
+"dist": 376,
+"kms": {
+"sanyo": 76.924
+},
+"adj": {
+"sanyo": [
+"東尾道",
+"尾道"
+]
+},
+"elev": 45.7,
+"elevTg": 10.4,
+"dh": 35.3,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/19_vol_186/area/",
+"title": "JR西日本 Blue Signal 再訪！沿線点描 山陽本線 岡山〜三原"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E8%A5%BF%E5%9C%8B%E5%AF%BA%20%E4%B8%89%E9%87%8D%E5%A1%94%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E8%A5%BF%E5%9C%8B%E5%AF%BA%20%E4%B8%89%E9%87%8D%E5%A1%94"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E8%A5%BF%E5%9C%8B%E5%AF%BA%20%E4%B8%89%E9%87%8D%E5%A1%94%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-onomichi-jodoji-yama",
+"zh": "淨土寺山 展望台（不動岩）",
+"ja": "浄土寺山 展望台",
+"lines": [
+"sanyo"
+],
+"th": [
+"high",
+"sea",
+"isl",
+"town"
+],
+"f": "70–200mm",
+"note": "淨土寺後山的展望台，可俯看沿尾道水道東側行駛的山陽本線與向島。登山步道約 20–30 分，為候選機位。",
+"rule": "登山步道，日落後下山需頭燈。",
+"park": "淨土寺參拜者停車場（未查證營業時間）",
+"conf": "B",
+"coordNote": "攝影者位置取自 浄土寺山 山頂 (OSM)；展望台在山頂附近；實際腳架位置需現場確認。",
+"ph": [
+34.41497,
+133.21323
+],
+"tg": [
+34.411434,
+133.211896
+],
+"brg": 197.3,
+"dist": 412,
+"kms": {
+"sanyo": 76.166
+},
+"adj": {
+"sanyo": [
+"東尾道",
+"尾道"
+]
+},
+"elev": 176.5,
+"elevTg": 9.8,
+"dh": 166.7,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_194/area/",
+"title": "JR西日本 Blue Signal 沿線点描 山陽本線 福山〜西条"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E6%B5%84%E5%9C%9F%E5%AF%BA%E5%B1%B1%20%E5%B1%95%E6%9C%9B%E5%8F%B0%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E6%B5%84%E5%9C%9F%E5%AF%BA%E5%B1%B1%20%E5%B1%95%E6%9C%9B%E5%8F%B0"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E6%B5%84%E5%9C%9F%E5%AF%BA%E5%B1%B1%20%E5%B1%95%E6%9C%9B%E5%8F%B0%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-onomichi-jodoji-shore",
+"zh": "淨土寺下 尾道水道沿線",
+"ja": "浄土寺下 尾道水道沿い",
+"lines": [
+"sanyo"
+],
+"th": [
+"sea",
+"town"
+],
+"f": "24–70mm／70–200mm",
+"note": "山陽本線在淨土寺一帶貼近尾道水道，可從國道 2 號側步道拍列車與水道。候選機位。",
+"rule": "國道 2 號車流量大，勿在路肩停車。",
+"park": "尾道市營停車場",
+"conf": "C",
+"coordNote": "候選：依來源區間（東尾道〜尾道）於軌道旁 40m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"東尾道",
+"尾道"
+],
+"ph": [
+34.41187,
+133.210251
+],
+"tg": [
+34.41153,
+133.210111
+],
+"brg": 198.8,
+"dist": 40,
+"kms": {
+"sanyo": 76.331
+},
+"adj": {
+"sanyo": [
+"東尾道",
+"尾道"
+]
+},
+"elev": 18.8,
+"elevTg": 10.2,
+"dh": 8.6,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_194/area/",
+"title": "JR西日本 Blue Signal 沿線点描 山陽本線 福山〜西条"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E6%B5%84%E5%9C%9F%E5%AF%BA%E4%B8%8B%20%E5%B0%BE%E9%81%93%E6%B0%B4%E9%81%93%E6%B2%BF%E3%81%84%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E6%B5%84%E5%9C%9F%E5%AF%BA%E4%B8%8B%20%E5%B0%BE%E9%81%93%E6%B0%B4%E9%81%93%E6%B2%BF%E3%81%84"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E6%B5%84%E5%9C%9F%E5%AF%BA%E4%B8%8B%20%E5%B0%BE%E9%81%93%E6%B0%B4%E9%81%93%E6%B2%BF%E3%81%84%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-onomichi-station-deck",
+"zh": "尾道站 2 樓展望露台",
+"ja": "尾道駅 2階展望デッキ",
+"lines": [
+"sanyo"
+],
+"th": [
+"town",
+"sea"
+],
+"f": "16–35mm／24–70mm",
+"note": "官方介紹尾道站 2 樓展望露台可看到站前尾道水道全景；列車進出站可同框。",
+"rule": "車站設施開放時間內使用。",
+"park": "尾道站前收費停車場",
+"conf": "C",
+"coordNote": "座標為推定，需現場確認。",
+"ph": [
+34.4049,
+133.1934
+],
+"tg": [
+34.405337,
+133.194384
+],
+"brg": 61.7,
+"dist": 103,
+"kms": {
+"sanyo": 78.123
+},
+"adj": {
+"sanyo": [
+"東尾道",
+"尾道"
+]
+},
+"elev": 2.9,
+"elevTg": 3.1,
+"dh": -0.2,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_194/area/",
+"title": "JR西日本 Blue Signal 沿線点描 山陽本線 福山〜西条"
+},
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/19_vol_186/area/",
+"title": "JR西日本 Blue Signal 再訪！沿線点描 山陽本線 岡山〜三原"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%B0%BE%E9%81%93%E9%A7%85%202%E9%9A%8E%E5%B1%95%E6%9C%9B%E3%83%87%E3%83%83%E3%82%AD%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%B0%BE%E9%81%93%E9%A7%85%202%E9%9A%8E%E5%B1%95%E6%9C%9B%E3%83%87%E3%83%83%E3%82%AD"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%B0%BE%E9%81%93%E9%A7%85%202%E9%9A%8E%E5%B1%95%E6%9C%9B%E3%83%87%E3%83%83%E3%82%AD%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-onomichi-itozaki-coast",
+"zh": "尾道〜糸崎 海岸區間",
+"ja": "尾道〜糸崎 海沿い",
+"lines": [
+"sanyo"
+],
+"th": [
+"sea",
+"isl",
+"brg"
+],
+"f": "24–70mm／70–200mm",
+"note": "官方以車窗作品介紹「尾道〜糸崎 沿瀨戶內海行駛，可見因島方向的橋梁」。由陸側高處或海側護岸拍攝為候選。",
+"rule": "沿線多為私有地與住宅，勿進入軌道用地。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（尾道〜糸崎）於軌道旁 60m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"尾道",
+"糸崎"
+],
+"ph": [
+34.391152,
+133.142722
+],
+"tg": [
+34.391596,
+133.142351
+],
+"brg": 325.4,
+"dist": 60,
+"kms": {
+"sanyo": 83.174
+},
+"adj": {
+"sanyo": [
+"尾道",
+"糸崎"
+]
+},
+"elev": 3.4,
+"elevTg": 7.1,
+"dh": -3.7,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_194/area/",
+"title": "JR西日本 Blue Signal 沿線点描 山陽本線 福山〜西条"
+},
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/19_vol_186/area/",
+"title": "JR西日本 Blue Signal 再訪！沿線点描 山陽本線 岡山〜三原"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%B0%BE%E9%81%93%E3%80%9C%E7%B3%B8%E5%B4%8E%20%E6%B5%B7%E6%B2%BF%E3%81%84%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%B0%BE%E9%81%93%E3%80%9C%E7%B3%B8%E5%B4%8E%20%E6%B5%B7%E6%B2%BF%E3%81%84"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%B0%BE%E9%81%93%E3%80%9C%E7%B3%B8%E5%B4%8E%20%E6%B5%B7%E6%B2%BF%E3%81%84%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-itozaki",
+"zh": "糸崎站周邊（電車區與海）",
+"ja": "糸崎駅付近",
+"lines": [
+"sanyo"
+],
+"th": [
+"sea",
+"town"
+],
+"f": "70–200mm",
+"note": "糸崎為列車折返站，車種與班次變化多。候選機位。",
+"rule": "勿進入車站與電車區管制範圍。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（糸崎〜三原）於軌道旁 80m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"糸崎",
+"三原"
+],
+"ph": [
+34.393575,
+133.09895
+],
+"tg": [
+34.394148,
+133.099477
+],
+"brg": 37.2,
+"dist": 80,
+"kms": {
+"sanyo": 87.846
+},
+"adj": {
+"sanyo": [
+"糸崎",
+"三原"
+]
+},
+"elev": 2.0,
+"elevTg": 2.2,
+"dh": -0.2,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/19_vol_186/area/",
+"title": "JR西日本 Blue Signal 再訪！沿線点描 山陽本線 岡山〜三原"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E7%B3%B8%E5%B4%8E%E9%A7%85%E4%BB%98%E8%BF%91%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E7%B3%B8%E5%B4%8E%E9%A7%85%E4%BB%98%E8%BF%91"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E7%B3%B8%E5%B4%8E%E9%A7%85%E4%BB%98%E8%BF%91%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-mihara-castle",
+"zh": "三原城跡 天主台（車站與新幹線）",
+"ja": "三原城跡 天主台",
+"lines": [
+"sanyo",
+"shinkansen"
+],
+"th": [
+"castle",
+"town"
+],
+"f": "16–35mm／24–70mm",
+"note": "官方說明三原站建於三原城本丸跡上，天主台緊鄰車站，可拍石垣與新幹線、在來線同框。",
+"rule": "天主台開放時間有限（依三原市公告），勿攀爬石垣。",
+"park": "三原站周邊收費停車場",
+"conf": "B",
+"coordNote": "攝影者位置取自 三原城跡 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.40122,
+133.0827
+],
+"tg": [
+34.400512,
+133.082997
+],
+"brg": 160.9,
+"dist": 83,
+"kms": {
+"sanyo": 89.65,
+"shinkansen": 84.212
+},
+"adj": {
+"sanyo": [
+"三原",
+"本郷"
+],
+"shinkansen": [
+"三原",
+"東広島"
+]
+},
+"elev": 14.4,
+"elevTg": 3.6,
+"dh": 10.8,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_193/area/",
+"title": "JR西日本 Blue Signal 沿線点描 呉線 三原〜呉"
+},
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/26_vol_208/area/",
+"title": "JR西日本 Blue Signal 沿線点描 呉線 三原〜呉（含 etSETOra 安芸幸崎〜忠海 作品）"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E4%B8%89%E5%8E%9F%E5%9F%8E%E8%B7%A1%20%E5%A4%A9%E4%B8%BB%E5%8F%B0%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E4%B8%89%E5%8E%9F%E5%9F%8E%E8%B7%A1%20%E5%A4%A9%E4%B8%BB%E5%8F%B0"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E4%B8%89%E5%8E%9F%E5%9F%8E%E8%B7%A1%20%E5%A4%A9%E4%B8%BB%E5%8F%B0%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-hongo-numata",
+"zh": "本郷〜河内 沼田川沿線",
+"ja": "本郷〜河内 沼田川",
+"lines": [
+"sanyo"
+],
+"th": [
+"river",
+"mtn",
+"curve"
+],
+"f": "70–200mm",
+"note": "山陽本線沿沼田川谷地上行，山景與河川構圖。候選機位。",
+"rule": "縣道沿線路肩窄，勿路邊停車。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（本郷〜河内）於軌道旁 90m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"本郷",
+"河内"
+],
+"ph": [
+34.441025,
+132.956595
+],
+"tg": [
+34.441834,
+132.956632
+],
+"brg": 2.2,
+"dist": 90,
+"kms": {
+"sanyo": 104.022
+},
+"adj": {
+"sanyo": [
+"本郷",
+"河内"
+]
+},
+"elev": 16.4,
+"elevTg": 25.8,
+"dh": -9.4,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_194/area/",
+"title": "JR西日本 Blue Signal 沿線点描 山陽本線 福山〜西条"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E6%9C%AC%E9%83%B7%E3%80%9C%E6%B2%B3%E5%86%85%20%E6%B2%BC%E7%94%B0%E5%B7%9D%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E6%9C%AC%E9%83%B7%E3%80%9C%E6%B2%B3%E5%86%85%20%E6%B2%BC%E7%94%B0%E5%B7%9D"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E6%9C%AC%E9%83%B7%E3%80%9C%E6%B2%B3%E5%86%85%20%E6%B2%BC%E7%94%B0%E5%B7%9D%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-senohachi-seno",
+"zh": "瀨野八 上坡區間（瀨野側）",
+"ja": "セノハチ 瀬野側",
+"lines": [
+"sanyo"
+],
+"th": [
+"mtn",
+"curve"
+],
+"f": "70–200mm／200–400mm",
+"note": "山陽本線最陡坡「瀨野八」，貨物列車由 EF210-300 補機推送。貨物時刻未公開，本網站不提供貨物通過時間。候選機位。",
+"rule": "山區道路狹窄，勿在民宅前停車。",
+"park": "瀬野站周邊（未查證）",
+"conf": "C",
+"coordNote": "候選：依來源區間（瀬野〜八本松）於軌道旁 70m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"瀬野",
+"八本松"
+],
+"ph": [
+34.435391,
+132.631647
+],
+"tg": [
+34.43494,
+132.632181
+],
+"brg": 135.7,
+"dist": 70,
+"kms": {
+"sanyo": 141.982
+},
+"adj": {
+"sanyo": [
+"八本松",
+"瀬野"
+]
+},
+"elev": 147.8,
+"elevTg": 116.6,
+"dh": 31.2,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_194/area/",
+"title": "JR西日本 Blue Signal 沿線点描 山陽本線 福山〜西条"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E3%82%BB%E3%83%8E%E3%83%8F%E3%83%81%20%E7%80%AC%E9%87%8E%E5%81%B4%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E3%82%BB%E3%83%8E%E3%83%8F%E3%83%81%20%E7%80%AC%E9%87%8E%E5%81%B4"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E3%82%BB%E3%83%8E%E3%83%8F%E3%83%81%20%E7%80%AC%E9%87%8E%E5%81%B4%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-senohachi-hachihonmatsu",
+"zh": "瀨野八 上坡區間（八本松側彎道）",
+"ja": "セノハチ 八本松側",
+"lines": [
+"sanyo"
+],
+"th": [
+"mtn",
+"curve"
+],
+"f": "70–200mm",
+"note": "坡頂側彎道，可拍上坡客車與貨物（補機）。貨物時刻未公開。候選機位。",
+"rule": "同上。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（瀬野〜八本松）於軌道旁 60m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"瀬野",
+"八本松"
+],
+"ph": [
+34.447859,
+132.665035
+],
+"tg": [
+34.448392,
+132.664932
+],
+"brg": 350.9,
+"dist": 60,
+"kms": {
+"sanyo": 137.716
+},
+"adj": {
+"sanyo": [
+"八本松",
+"瀬野"
+]
+},
+"elev": 210.5,
+"elevTg": 213.0,
+"dh": -2.5,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_194/area/",
+"title": "JR西日本 Blue Signal 沿線点描 山陽本線 福山〜西条"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E3%82%BB%E3%83%8E%E3%83%8F%E3%83%81%20%E5%85%AB%E6%9C%AC%E6%9D%BE%E5%81%B4%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E3%82%BB%E3%83%8E%E3%83%8F%E3%83%81%20%E5%85%AB%E6%9C%AC%E6%9D%BE%E5%81%B4"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E3%82%BB%E3%83%8E%E3%83%8F%E3%83%81%20%E5%85%AB%E6%9C%AC%E6%9D%BE%E5%81%B4%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-saijo-sakagura",
+"zh": "西條酒藏通與山陽本線",
+"ja": "西条 酒蔵通り付近",
+"lines": [
+"sanyo"
+],
+"th": [
+"town"
+],
+"f": "24–70mm",
+"note": "官方介紹西條酒藏的紅磚煙囪；列車同框角度需現場確認，候選機位。",
+"rule": "酒藏為私人企業，請在公共道路拍攝。",
+"park": "西條站周邊收費停車場",
+"conf": "C",
+"coordNote": "候選：依來源區間（西高屋〜西条）於軌道旁 150m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"西高屋",
+"西条"
+],
+"ph": [
+34.434137,
+132.750167
+],
+"tg": [
+34.432878,
+132.750755
+],
+"brg": 158.9,
+"dist": 150,
+"kms": {
+"sanyo": 128.475
+},
+"adj": {
+"sanyo": [
+"西高屋",
+"西条"
+]
+},
+"elev": 220.1,
+"elevTg": 219.0,
+"dh": 1.1,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_194/area/",
+"title": "JR西日本 Blue Signal 沿線点描 山陽本線 福山〜西条"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E8%A5%BF%E6%9D%A1%20%E9%85%92%E8%94%B5%E9%80%9A%E3%82%8A%E4%BB%98%E8%BF%91%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E8%A5%BF%E6%9D%A1%20%E9%85%92%E8%94%B5%E9%80%9A%E3%82%8A%E4%BB%98%E8%BF%91"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E8%A5%BF%E6%9D%A1%20%E9%85%92%E8%94%B5%E9%80%9A%E3%82%8A%E4%BB%98%E8%BF%91%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-miyajimaguchi-ajina",
+"zh": "阿品〜宮島口 海岸（宮島遠景）",
+"ja": "阿品〜宮島口 海沿い",
+"lines": [
+"sanyo"
+],
+"th": [
+"sea",
+"isl"
+],
+"f": "70–200mm",
+"note": "山陽本線沿廣島灣西岸，背景可納入宮島。候選機位。",
+"rule": "海岸護岸注意浪況。",
+"park": "宮島口周邊收費停車場",
+"conf": "C",
+"coordNote": "候選：依來源區間（阿品〜宮島口）於軌道旁 70m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"阿品",
+"宮島口"
+],
+"ph": [
+34.318366,
+132.30903
+],
+"tg": [
+34.317849,
+132.309464
+],
+"brg": 145.3,
+"dist": 70,
+"kms": {
+"sanyo": 181.935
+},
+"adj": {
+"sanyo": [
+"阿品",
+"宮島口"
+]
+},
+"elev": 15.9,
+"elevTg": 2.7,
+"dh": 13.2,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/16_vol_168/area/",
+"title": "JR西日本 Blue Signal 沿線点描 山陽本線 広島〜岩国"
+},
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/25_vol_205/area/",
+"title": "JR西日本 Blue Signal 沿線点描 山陽本線 広島〜徳山"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E9%98%BF%E5%93%81%E3%80%9C%E5%AE%AE%E5%B3%B6%E5%8F%A3%20%E6%B5%B7%E6%B2%BF%E3%81%84%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E9%98%BF%E5%93%81%E3%80%9C%E5%AE%AE%E5%B3%B6%E5%8F%A3%20%E6%B5%B7%E6%B2%BF%E3%81%84"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E9%98%BF%E5%93%81%E3%80%9C%E5%AE%AE%E5%B3%B6%E5%8F%A3%20%E6%B5%B7%E6%B2%BF%E3%81%84%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-maezora-onoura",
+"zh": "前空〜大野浦 大野瀨戶沿岸",
+"ja": "前空〜大野浦 大野瀬戸",
+"lines": [
+"sanyo"
+],
+"th": [
+"sea",
+"isl",
+"sun"
+],
+"f": "70–200mm",
+"note": "面向宮島與大野瀨戶的沿海區間，傍晚逆光可拍海面反光。候選機位。",
+"rule": "國道 2 號沿線勿路邊停車。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（前空〜大野浦）於軌道旁 80m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"前空",
+"大野浦"
+],
+"ph": [
+34.288948,
+132.281234
+],
+"tg": [
+34.289546,
+132.280751
+],
+"brg": 326.3,
+"dist": 80,
+"kms": {
+"sanyo": 186.15
+},
+"adj": {
+"sanyo": [
+"前空",
+"大野浦"
+]
+},
+"elev": 3.4,
+"elevTg": 3.1,
+"dh": 0.3,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/16_vol_168/area/",
+"title": "JR西日本 Blue Signal 沿線点描 山陽本線 広島〜岩国"
+},
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/25_vol_205/area/",
+"title": "JR西日本 Blue Signal 沿線点描 山陽本線 広島〜徳山"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%89%8D%E7%A9%BA%E3%80%9C%E5%A4%A7%E9%87%8E%E6%B5%A6%20%E5%A4%A7%E9%87%8E%E7%80%AC%E6%88%B8%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%89%8D%E7%A9%BA%E3%80%9C%E5%A4%A7%E9%87%8E%E6%B5%A6%20%E5%A4%A7%E9%87%8E%E7%80%AC%E6%88%B8"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%89%8D%E7%A9%BA%E3%80%9C%E5%A4%A7%E9%87%8E%E6%B5%A6%20%E5%A4%A7%E9%87%8E%E7%80%AC%E6%88%B8%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-kasaoka",
+"zh": "笠岡站周邊（笠岡港）",
+"ja": "笠岡駅付近",
+"lines": [
+"sanyo"
+],
+"th": [
+"sea",
+"town"
+],
+"f": "70–200mm",
+"note": "笠岡站位於港灣旁，官方介紹笠岡區間（鱟博物館）。列車與港灣同框為候選。",
+"rule": "港區作業區勿進入。",
+"park": "笠岡站周邊收費停車場",
+"conf": "C",
+"coordNote": "候選：依來源區間（笠岡〜大門）於軌道旁 100m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"笠岡",
+"大門"
+],
+"ph": [
+34.511203,
+133.493262
+],
+"tg": [
+34.511905,
+133.493945
+],
+"brg": 38.7,
+"dist": 100,
+"kms": {
+"sanyo": 44.824
+},
+"adj": {
+"sanyo": [
+"笠岡",
+"大門"
+]
+},
+"elev": 7.0,
+"elevTg": 8.7,
+"dh": -1.7,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/19_vol_186/area/",
+"title": "JR西日本 Blue Signal 再訪！沿線点描 山陽本線 岡山〜三原"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E7%AC%A0%E5%B2%A1%E9%A7%85%E4%BB%98%E8%BF%91%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E7%AC%A0%E5%B2%A1%E9%A7%85%E4%BB%98%E8%BF%91"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E7%AC%A0%E5%B2%A1%E9%A7%85%E4%BB%98%E8%BF%91%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-kurashiki-takahashi",
+"zh": "高梁川橋梁（新倉敷側，在來線＋新幹線）",
+"ja": "高梁川橋梁",
+"lines": [
+"sanyo",
+"shinkansen"
+],
+"th": [
+"river",
+"brg"
+],
+"f": "70–200mm",
+"note": "山陽本線與山陽新幹線並行跨越高梁川，河堤可拍長橋。候選機位。",
+"rule": "河堤道路車輛通行，注意安全。",
+"park": "河川敷（未查證）",
+"conf": "C",
+"coordNote": "候選：依來源區間（西阿知〜新倉敷）於軌道旁 150m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"西阿知",
+"新倉敷"
+],
+"ph": [
+34.584552,
+133.708643
+],
+"tg": [
+34.583204,
+133.708593
+],
+"brg": 181.7,
+"dist": 150,
+"kms": {
+"sanyo": 21.65,
+"shinkansen": 22.43
+},
+"adj": {
+"sanyo": [
+"西阿知",
+"新倉敷"
+],
+"shinkansen": [
+"岡山",
+"新倉敷"
+]
+},
+"elev": 3.2,
+"elevTg": 10.9,
+"dh": -7.7,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/19_vol_186/area/",
+"title": "JR西日本 Blue Signal 再訪！沿線点描 山陽本線 岡山〜三原"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E9%AB%98%E6%A2%81%E5%B7%9D%E6%A9%8B%E6%A2%81%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E9%AB%98%E6%A2%81%E5%B7%9D%E6%A9%8B%E6%A2%81"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E9%AB%98%E6%A2%81%E5%B7%9D%E6%A9%8B%E6%A2%81%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-okayama-castle",
+"zh": "岡山站周邊（岡山城方向不可見列車，僅作行程）",
+"ja": "岡山駅 付近",
+"lines": [
+"sanyo",
+"hakubi",
+"seto",
+"kibi"
+],
+"th": [
+"town"
+],
+"f": "70–200mm",
+"note": "岡山站西側多線匯集（山陽、伯備、瀨戶大橋、吉備），可拍多種車輛。候選機位。",
+"rule": "市區道路，注意交通。",
+"park": "岡山站周邊收費停車場",
+"conf": "C",
+"coordNote": "候選：依來源區間（岡山〜北長瀬）於軌道旁 80m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"岡山",
+"北長瀬"
+],
+"ph": [
+34.663005,
+133.913641
+],
+"tg": [
+34.662414,
+133.91414
+],
+"brg": 145.2,
+"dist": 80,
+"kms": {
+"sanyo": 0.477,
+"hakubi": 0.0,
+"seto": 0.456,
+"kibi": 0.505
+},
+"adj": {
+"sanyo": [
+"岡山",
+"北長瀬"
+],
+"hakubi": [
+"倉敷",
+"清音"
+],
+"seto": [
+"岡山",
+"大元"
+],
+"kibi": [
+"岡山",
+"備前三門"
+]
+},
+"elev": 1.9,
+"elevTg": 3.0,
+"dh": -1.1,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/19_vol_186/area/",
+"title": "JR西日本 Blue Signal 再訪！沿線点描 山陽本線 岡山〜三原"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%B2%A1%E5%B1%B1%E9%A7%85%20%E4%BB%98%E8%BF%91%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%B2%A1%E5%B1%B1%E9%A7%85%20%E4%BB%98%E8%BF%91"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%B2%A1%E5%B1%B1%E9%A7%85%20%E4%BB%98%E8%BF%91%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-sunami-inari",
+"zh": "須波稻荷神社 海中鳥居",
+"ja": "須波稲荷神社",
+"lines": [
+"kure"
+],
+"th": [
+"sea",
+"sun"
+],
+"f": "16–35mm／24–70mm",
+"note": "官方作品：滿潮時鳥居看似浮在海上，也是朝霞景點。呉線在神社附近通過，列車同框角度需現場確認。候選機位。",
+"rule": "神社境內禮儀；退潮/滿潮時間請另查潮汐表。",
+"park": "須波港周邊（未查證）",
+"conf": "C",
+"coordNote": "候選：依來源區間（三原〜須波）於軌道旁 60m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"三原",
+"須波"
+],
+"ph": [
+34.377159,
+133.086001
+],
+"tg": [
+34.377385,
+133.086595
+],
+"brg": 65.3,
+"dist": 60,
+"kms": {
+"kure": 4.16
+},
+"adj": {
+"kure": [
+"三原",
+"須波"
+]
+},
+"elev": 56.4,
+"elevTg": 14.9,
+"dh": 41.5,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/26_vol_208/area/",
+"title": "JR西日本 Blue Signal 沿線点描 呉線 三原〜呉（含 etSETOra 安芸幸崎〜忠海 作品）"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E9%A0%88%E6%B3%A2%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E9%A0%88%E6%B3%A2%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E9%A0%88%E6%B3%A2%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-fudekage",
+"zh": "筆影山 展望台（多島美俯瞰）",
+"ja": "筆影山",
+"lines": [
+"kure"
+],
+"th": [
+"high",
+"isl",
+"sea",
+"sun"
+],
+"f": "16–35mm／70–200mm",
+"note": "官方作品「筆影山：眺望しまなみ海道的多島美」。山下為呉線三原〜須波區間，列車在遠方很小，建議 200mm 以上。列車可見性為候選。",
+"rule": "山頂道路狹窄，冬季清晨可能結冰。",
+"park": "筆影山山頂停車場（小型）",
+"conf": "B",
+"coordNote": "攝影者位置取自 筆影山 山頂 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.37588,
+133.08143
+],
+"tg": [
+34.38267,
+133.07436
+],
+"brg": 319.3,
+"dist": 996,
+"kms": {
+"kure": 2.85
+},
+"adj": {
+"kure": [
+"三原",
+"須波"
+]
+},
+"elev": 311.7,
+"elevTg": 8.5,
+"dh": 303.2,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_193/area/",
+"title": "JR西日本 Blue Signal 沿線点描 呉線 三原〜呉"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E7%AD%86%E5%BD%B1%E5%B1%B1%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E7%AD%86%E5%BD%B1%E5%B1%B1"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E7%AD%86%E5%BD%B1%E5%B1%B1%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-sunami-sagi",
+"zh": "須波〜安芸幸崎 海岸（佐木島）",
+"ja": "須波〜安芸幸崎 海沿い",
+"lines": [
+"kure"
+],
+"th": [
+"sea",
+"isl"
+],
+"f": "24–70mm／70–200mm",
+"note": "呉線緊貼海岸，海面對面為佐木島。候選機位。",
+"rule": "國道 185 號沿線停車困難（みんなのカメラ提醒），勿路邊停車。",
+"park": "須波站周邊",
+"conf": "C",
+"coordNote": "候選：依來源區間（須波〜安芸幸崎）於軌道旁 50m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"須波",
+"安芸幸崎"
+],
+"ph": [
+34.3441,
+133.07471
+],
+"tg": [
+34.34368,
+133.074904
+],
+"brg": 159.1,
+"dist": 50,
+"kms": {
+"kure": 8.251
+},
+"adj": {
+"kure": [
+"須波",
+"安芸幸崎"
+]
+},
+"elev": 27.3,
+"elevTg": 2.9,
+"dh": 24.4,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/10_vol_133/location/index.html",
+"title": "JR西日本 Blue Signal 原風景を往く 呉線 三原〜海田市"
+},
+{
+"url": "https://www.minnacamera.com/spots/2482",
+"title": "みんなのカメラ 呉線 撮影スポット（停車注意事項）"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E9%A0%88%E6%B3%A2%E3%80%9C%E5%AE%89%E8%8A%B8%E5%B9%B8%E5%B4%8E%20%E6%B5%B7%E6%B2%BF%E3%81%84%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E9%A0%88%E6%B3%A2%E3%80%9C%E5%AE%89%E8%8A%B8%E5%B9%B8%E5%B4%8E%20%E6%B5%B7%E6%B2%BF%E3%81%84"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E9%A0%88%E6%B3%A2%E3%80%9C%E5%AE%89%E8%8A%B8%E5%B9%B8%E5%B4%8E%20%E6%B5%B7%E6%B2%BF%E3%81%84%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-sachizaki-tadanoumi",
+"zh": "安芸幸崎〜忠海 海岸（多多羅大橋遠景）",
+"ja": "安芸幸崎〜忠海 海沿い",
+"lines": [
+"kure"
+],
+"th": [
+"sea",
+"isl",
+"brg",
+"sun"
+],
+"f": "70–200mm／200–400mm",
+"note": "官方封面作品：etSETOra 在安芸幸崎〜忠海行駛，背景為多多羅大橋（しまなみ海道）。攝影者位置未公開，此為沿線推定候選位置。",
+"rule": "國道 185 號路肩窄，勿停車於路肩；勿進入軌道。",
+"park": "忠海站周邊（未查證）",
+"conf": "C",
+"coordNote": "候選：依來源區間（安芸幸崎〜忠海）於軌道旁 45m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"安芸幸崎",
+"忠海"
+],
+"ph": [
+34.330097,
+133.017591
+],
+"tg": [
+34.329802,
+133.017927
+],
+"brg": 136.7,
+"dist": 45,
+"kms": {
+"kure": 14.023
+},
+"adj": {
+"kure": [
+"安芸幸崎",
+"忠海"
+]
+},
+"elev": 31.3,
+"elevTg": 3.0,
+"dh": 28.3,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/26_vol_208/area/",
+"title": "JR西日本 Blue Signal 沿線点描 呉線 三原〜呉（含 etSETOra 安芸幸崎〜忠海 作品）"
+},
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_193/area/",
+"title": "JR西日本 Blue Signal 沿線点描 呉線 三原〜呉"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%AE%89%E8%8A%B8%E5%B9%B8%E5%B4%8E%E3%80%9C%E5%BF%A0%E6%B5%B7%20%E6%B5%B7%E6%B2%BF%E3%81%84%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%AE%89%E8%8A%B8%E5%B9%B8%E5%B4%8E%E3%80%9C%E5%BF%A0%E6%B5%B7%20%E6%B5%B7%E6%B2%BF%E3%81%84"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%AE%89%E8%8A%B8%E5%B9%B8%E5%B4%8E%E3%80%9C%E5%BF%A0%E6%B5%B7%20%E6%B5%B7%E6%B2%BF%E3%81%84%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-kurotaki",
+"zh": "黑瀧山 展望台（忠海・大久野島俯瞰）",
+"ja": "黒滝山",
+"lines": [
+"kure"
+],
+"th": [
+"high",
+"isl",
+"sea",
+"sun"
+],
+"f": "24–70mm／70–200mm",
+"note": "忠海北側的岩山，可俯看忠海港、大久野島與呉線。登山步道約 30–40 分。候選機位。",
+"rule": "登山步道陡峭，勿單獨夜間下山。",
+"park": "黒滝山登山口停車場（未查證）",
+"conf": "B",
+"coordNote": "攝影者位置取自 黒滝山 山頂 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.3457,
+132.99494
+],
+"tg": [
+34.337544,
+132.994988
+],
+"brg": 179.7,
+"dist": 907,
+"kms": {
+"kure": 16.75
+},
+"adj": {
+"kure": [
+"安芸幸崎",
+"忠海"
+]
+},
+"elev": 267.6,
+"elevTg": 2.8,
+"dh": 264.8,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/26_vol_208/area/",
+"title": "JR西日本 Blue Signal 沿線点描 呉線 三原〜呉（含 etSETOra 安芸幸崎〜忠海 作品）"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E9%BB%92%E6%BB%9D%E5%B1%B1%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E9%BB%92%E6%BB%9D%E5%B1%B1"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E9%BB%92%E6%BB%9D%E5%B1%B1%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-tadanoumi-port",
+"zh": "忠海港（大久野島航線）",
+"ja": "忠海港",
+"lines": [
+"kure"
+],
+"th": [
+"sea",
+"town"
+],
+"f": "24–70mm",
+"note": "官方作品「忠海港：前往大久野島的粉紅色客輪」。港口與呉線同框角度需現場確認。候選機位。",
+"rule": "港區勿妨礙乘船旅客。",
+"park": "忠海港停車場（收費）",
+"conf": "C",
+"coordNote": "候選：依來源區間（忠海〜安芸長浜）於軌道旁 120m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"忠海",
+"安芸長浜"
+],
+"ph": [
+34.335195,
+132.990128
+],
+"tg": [
+34.336178,
+132.98959
+],
+"brg": 335.7,
+"dist": 120,
+"kms": {
+"kure": 17.274
+},
+"adj": {
+"kure": [
+"忠海",
+"安芸長浜"
+]
+},
+"elev": 2.4,
+"elevTg": 2.7,
+"dh": -0.3,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/26_vol_208/area/",
+"title": "JR西日本 Blue Signal 沿線点描 呉線 三原〜呉（含 etSETOra 安芸幸崎〜忠海 作品）"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%BF%A0%E6%B5%B7%E6%B8%AF%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%BF%A0%E6%B5%B7%E6%B8%AF"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%BF%A0%E6%B5%B7%E6%B8%AF%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-nimado",
+"zh": "二窓 夕陽海岸",
+"ja": "二窓",
+"lines": [
+"kure"
+],
+"th": [
+"sea",
+"sun",
+"isl"
+],
+"f": "24–70mm／70–200mm",
+"note": "竹原市二窓一帶是西向夕陽海岸，呉線沿海通過。候選機位。",
+"rule": "海岸地形，注意浪況。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（忠海〜安芸長浜）於軌道旁 60m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"忠海",
+"安芸長浜"
+],
+"ph": [
+34.335327,
+132.974429
+],
+"tg": [
+34.334881,
+132.974062
+],
+"brg": 214.2,
+"dist": 60,
+"kms": {
+"kure": 18.757
+},
+"adj": {
+"kure": [
+"忠海",
+"安芸長浜"
+]
+},
+"elev": 28.4,
+"elevTg": 10.7,
+"dh": 17.7,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/10_vol_133/location/index.html",
+"title": "JR西日本 Blue Signal 原風景を往く 呉線 三原〜海田市"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E4%BA%8C%E7%AA%93%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E4%BA%8C%E7%AA%93"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E4%BA%8C%E7%AA%93%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-ohnori",
+"zh": "大乘〜竹原 海岸",
+"ja": "大乗〜竹原",
+"lines": [
+"kure"
+],
+"th": [
+"sea"
+],
+"f": "70–200mm",
+"note": "呉線竹原以東的沿海區間。候選機位。",
+"rule": "同上。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（大乗〜竹原）於軌道旁 60m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"大乗",
+"竹原"
+],
+"ph": [
+34.337565,
+132.932237
+],
+"tg": [
+34.337957,
+132.932685
+],
+"brg": 43.3,
+"dist": 60,
+"kms": {
+"kure": 23.003
+},
+"adj": {
+"kure": [
+"大乗",
+"竹原"
+]
+},
+"elev": 11.1,
+"elevTg": 8.6,
+"dh": 2.5,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/10_vol_133/location/index.html",
+"title": "JR西日本 Blue Signal 原風景を往く 呉線 三原〜海田市"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%A4%A7%E4%B9%97%E3%80%9C%E7%AB%B9%E5%8E%9F%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%A4%A7%E4%B9%97%E3%80%9C%E7%AB%B9%E5%8E%9F"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%A4%A7%E4%B9%97%E3%80%9C%E7%AB%B9%E5%8E%9F%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-takehara-town",
+"zh": "竹原 町並保存地區（行程）",
+"ja": "たけはら町並み保存地区",
+"lines": [
+"kure"
+],
+"th": [
+"town"
+],
+"f": "16–35mm",
+"note": "官方介紹竹原町並（本町通）。距離呉線約 0.5km，鐵道不入鏡，列為行程補充。",
+"rule": "住宅區，勿進入私宅。",
+"park": "竹原町並み保存地区 無料駐車場（未查證）",
+"conf": "C",
+"coordNote": "候選：依來源區間（竹原〜吉名）於軌道旁 500m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"竹原",
+"吉名"
+],
+"ph": [
+34.34295,
+132.904022
+],
+"tg": [
+34.338522,
+132.904969
+],
+"brg": 170.0,
+"dist": 500,
+"kms": {
+"kure": 25.646
+},
+"adj": {
+"kure": [
+"竹原",
+"吉名"
+]
+},
+"elev": 1.9,
+"elevTg": 3.4,
+"dh": -1.5,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/26_vol_208/area/",
+"title": "JR西日本 Blue Signal 沿線点描 呉線 三原〜呉（含 etSETOra 安芸幸崎〜忠海 作品）"
+},
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_193/area/",
+"title": "JR西日本 Blue Signal 沿線点描 呉線 三原〜呉"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E3%81%9F%E3%81%91%E3%81%AF%E3%82%89%E7%94%BA%E4%B8%A6%E3%81%BF%E4%BF%9D%E5%AD%98%E5%9C%B0%E5%8C%BA%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E3%81%9F%E3%81%91%E3%81%AF%E3%82%89%E7%94%BA%E4%B8%A6%E3%81%BF%E4%BF%9D%E5%AD%98%E5%9C%B0%E5%8C%BA"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E3%81%9F%E3%81%91%E3%81%AF%E3%82%89%E7%94%BA%E4%B8%A6%E3%81%BF%E4%BF%9D%E5%AD%98%E5%9C%B0%E5%8C%BA%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-akitsu-mitsu",
+"zh": "安芸津〜風早 三津灣牡蠣筏",
+"ja": "安芸津〜風早 三津湾",
+"lines": [
+"kure"
+],
+"th": [
+"sea"
+],
+"f": "70–200mm",
+"note": "官方作品「三津灣大量牡蠣筏」。呉線在灣岸通過。候選機位。",
+"rule": "漁港作業區勿進入。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（安芸津〜風早）於軌道旁 60m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"安芸津",
+"風早"
+],
+"ph": [
+34.314784,
+132.802166
+],
+"tg": [
+34.315292,
+132.801944
+],
+"brg": 340.2,
+"dist": 60,
+"kms": {
+"kure": 35.978
+},
+"adj": {
+"kure": [
+"安芸津",
+"風早"
+]
+},
+"elev": 8.9,
+"elevTg": 4.6,
+"dh": 4.3,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_193/area/",
+"title": "JR西日本 Blue Signal 沿線点描 呉線 三原〜呉"
+},
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/26_vol_208/area/",
+"title": "JR西日本 Blue Signal 沿線点描 呉線 三原〜呉（含 etSETOra 安芸幸崎〜忠海 作品）"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%AE%89%E8%8A%B8%E6%B4%A5%E3%80%9C%E9%A2%A8%E6%97%A9%20%E4%B8%89%E6%B4%A5%E6%B9%BE%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%AE%89%E8%8A%B8%E6%B4%A5%E3%80%9C%E9%A2%A8%E6%97%A9%20%E4%B8%89%E6%B4%A5%E6%B9%BE"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%AE%89%E8%8A%B8%E6%B4%A5%E3%80%9C%E9%A2%A8%E6%97%A9%20%E4%B8%89%E6%B4%A5%E6%B9%BE%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-kazahaya-yasuura",
+"zh": "風早〜安浦 海岸",
+"ja": "風早〜安浦",
+"lines": [
+"kure"
+],
+"th": [
+"sea",
+"isl"
+],
+"f": "70–200mm",
+"note": "呉線沿安芸灘的海岸區間。候選機位。",
+"rule": "國道 185 號沿線勿路邊停車。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（風早〜安浦）於軌道旁 60m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"風早",
+"安浦"
+],
+"ph": [
+34.280453,
+132.772675
+],
+"tg": [
+34.280021,
+132.773066
+],
+"brg": 143.2,
+"dist": 60,
+"kms": {
+"kure": 41.148
+},
+"adj": {
+"kure": [
+"風早",
+"安浦"
+]
+},
+"elev": 35.9,
+"elevTg": 10.2,
+"dh": 25.7,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/10_vol_133/location/index.html",
+"title": "JR西日本 Blue Signal 原風景を往く 呉線 三原〜海田市"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E9%A2%A8%E6%97%A9%E3%80%9C%E5%AE%89%E6%B5%A6%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E9%A2%A8%E6%97%A9%E3%80%9C%E5%AE%89%E6%B5%A6"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E9%A2%A8%E6%97%A9%E3%80%9C%E5%AE%89%E6%B5%A6%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-kawajiri-nigata",
+"zh": "安芸川尻〜仁方 海岸（安芸灘大橋）",
+"ja": "安芸川尻〜仁方",
+"lines": [
+"kure"
+],
+"th": [
+"sea",
+"brg",
+"isl"
+],
+"f": "70–200mm",
+"note": "官方文中提到安芸川尻一帶可見安芸灘大橋與下蒲刈島。列車與大橋同框位置為候選。",
+"rule": "同上。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（安芸川尻〜仁方）於軌道旁 60m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"安芸川尻",
+"仁方"
+],
+"ph": [
+34.215322,
+132.673542
+],
+"tg": [
+34.215861,
+132.673524
+],
+"brg": 358.4,
+"dist": 60,
+"kms": {
+"kure": 55.468
+},
+"adj": {
+"kure": [
+"安芸川尻",
+"仁方"
+]
+},
+"elev": 39.9,
+"elevTg": 29.2,
+"dh": 10.7,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_193/area/",
+"title": "JR西日本 Blue Signal 沿線点描 呉線 三原〜呉"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%AE%89%E8%8A%B8%E5%B7%9D%E5%B0%BB%E3%80%9C%E4%BB%81%E6%96%B9%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%AE%89%E8%8A%B8%E5%B7%9D%E5%B0%BB%E3%80%9C%E4%BB%81%E6%96%B9"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%AE%89%E8%8A%B8%E5%B7%9D%E5%B0%BB%E3%80%9C%E4%BB%81%E6%96%B9%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-noro-kabutoiwa",
+"zh": "野呂山 甲岩展望台（安芸灘群島）",
+"ja": "野呂山 かぶと岩展望台",
+"lines": [
+"kure"
+],
+"th": [
+"high",
+"isl",
+"brg",
+"sea",
+"sun"
+],
+"f": "16–35mm／70–200mm",
+"note": "官方作品：可見安芸灘大橋、蒲刈大橋與下蒲刈島。呉線在山下海岸，距離遠，列車可見性需現場確認。",
+"rule": "山頂道路冬季可能結冰，12 月清晨請留意路況。",
+"park": "野呂山 展望台停車場",
+"conf": "B",
+"coordNote": "攝影者位置取自 野呂山 山頂 (OSM)；甲岩展望台位於山頂周邊，需現場確認；實際腳架位置需現場確認。",
+"ph": [
+34.26429,
+132.67491
+],
+"tg": [
+34.221976,
+132.654745
+],
+"brg": 201.5,
+"dist": 5057,
+"kms": {
+"kure": 57.441
+},
+"adj": {
+"kure": [
+"仁方",
+"広"
+]
+},
+"elev": 747.8,
+"elevTg": 2.7,
+"dh": 745.1,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/26_vol_208/area/",
+"title": "JR西日本 Blue Signal 沿線点描 呉線 三原〜呉（含 etSETOra 安芸幸崎〜忠海 作品）"
+},
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_193/area/",
+"title": "JR西日本 Blue Signal 沿線点描 呉線 三原〜呉"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E9%87%8E%E5%91%82%E5%B1%B1%20%E3%81%8B%E3%81%B6%E3%81%A8%E5%B2%A9%E5%B1%95%E6%9C%9B%E5%8F%B0%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E9%87%8E%E5%91%82%E5%B1%B1%20%E3%81%8B%E3%81%B6%E3%81%A8%E5%B2%A9%E5%B1%95%E6%9C%9B%E5%8F%B0"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E9%87%8E%E5%91%82%E5%B1%B1%20%E3%81%8B%E3%81%B6%E3%81%A8%E5%B2%A9%E5%B1%95%E6%9C%9B%E5%8F%B0%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-hiro-nigata",
+"zh": "仁方〜廣 海岸",
+"ja": "仁方〜広",
+"lines": [
+"kure"
+],
+"th": [
+"sea"
+],
+"f": "70–200mm",
+"note": "候選機位。",
+"rule": "工業區與港區勿進入。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（仁方〜広）於軌道旁 60m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"仁方",
+"広"
+],
+"ph": [
+34.22374,
+132.644119
+],
+"tg": [
+34.224277,
+132.644185
+],
+"brg": 5.8,
+"dist": 60,
+"kms": {
+"kure": 58.46
+},
+"adj": {
+"kure": [
+"仁方",
+"広"
+]
+},
+"elev": 41.9,
+"elevTg": 31.3,
+"dh": 10.6,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/10_vol_133/location/index.html",
+"title": "JR西日本 Blue Signal 原風景を往く 呉線 三原〜海田市"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E4%BB%81%E6%96%B9%E3%80%9C%E5%BA%83%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E4%BB%81%E6%96%B9%E3%80%9C%E5%BA%83"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E4%BB%81%E6%96%B9%E3%80%9C%E5%BA%83%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-kure-yamato",
+"zh": "吳 歷史見證之丘（造船廠）",
+"ja": "歴史の見える丘",
+"lines": [
+"kure"
+],
+"th": [
+"town",
+"sea"
+],
+"f": "24–70mm／70–200mm",
+"note": "官方作品「歷史見證之丘：眺望大和建造船塢」。呉線在丘陵北側通過，列車同框為候選。",
+"rule": "公園內。",
+"park": "附近收費停車場",
+"conf": "B",
+"coordNote": "攝影者位置取自 歴史の見える丘 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.23278,
+132.56097
+],
+"tg": [
+34.241841,
+132.562006
+],
+"brg": 5.4,
+"dist": 1012,
+"kms": {
+"kure": 66.3
+},
+"adj": {
+"kure": [
+"安芸阿賀",
+"呉"
+]
+},
+"elev": 42.5,
+"elevTg": 7.8,
+"dh": 34.7,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/26_vol_208/area/",
+"title": "JR西日本 Blue Signal 沿線点描 呉線 三原〜呉（含 etSETOra 安芸幸崎〜忠海 作品）"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E6%AD%B4%E5%8F%B2%E3%81%AE%E8%A6%8B%E3%81%88%E3%82%8B%E4%B8%98%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E6%AD%B4%E5%8F%B2%E3%81%AE%E8%A6%8B%E3%81%88%E3%82%8B%E4%B8%98"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E6%AD%B4%E5%8F%B2%E3%81%AE%E8%A6%8B%E3%81%88%E3%82%8B%E4%B8%98%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-yoshiura",
+"zh": "吉浦〜かるが浜 吳灣海岸",
+"ja": "吉浦〜かるが浜",
+"lines": [
+"kure"
+],
+"th": [
+"sea",
+"town"
+],
+"f": "24–70mm／70–200mm",
+"note": "呉線沿吳灣，海上可見艦艇與船隻。候選機位。",
+"rule": "海上自衛隊相關設施禁止拍攝區域請遵守現場標示。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（吉浦〜かるが浜）於軌道旁 50m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"吉浦",
+"かるが浜"
+],
+"ph": [
+34.260311,
+132.522573
+],
+"tg": [
+34.260633,
+132.522952
+],
+"brg": 44.2,
+"dist": 50,
+"kms": {
+"kure": 71.297
+},
+"adj": {
+"kure": [
+"吉浦",
+"かるが浜"
+]
+},
+"elev": 5.0,
+"elevTg": 5.9,
+"dh": -0.9,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/10_vol_133/location/index.html",
+"title": "JR西日本 Blue Signal 原風景を往く 呉線 三原〜海田市"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%90%89%E6%B5%A6%E3%80%9C%E3%81%8B%E3%82%8B%E3%81%8C%E6%B5%9C%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%90%89%E6%B5%A6%E3%80%9C%E3%81%8B%E3%82%8B%E3%81%8C%E6%B5%9C"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%90%89%E6%B5%A6%E3%80%9C%E3%81%8B%E3%82%8B%E3%81%8C%E6%B5%9C%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-tenno",
+"zh": "天應〜吳 Portopia 海岸",
+"ja": "天応〜呉ポートピア",
+"lines": [
+"kure"
+],
+"th": [
+"sea",
+"isl",
+"sun"
+],
+"f": "24–70mm／70–200mm",
+"note": "廣島灣東岸，面向江田島方向的西向海景，傍晚逆光。候選機位。",
+"rule": "國道 31 號車流量大。",
+"park": "呉ポートピアパーク 停車場（未查證）",
+"conf": "C",
+"coordNote": "候選：依來源區間（天応〜呉ポートピア）於軌道旁 50m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"天応",
+"呉ポートピア"
+],
+"ph": [
+34.286618,
+132.517255
+],
+"tg": [
+34.286796,
+132.517754
+],
+"brg": 66.7,
+"dist": 50,
+"kms": {
+"kure": 74.666
+},
+"adj": {
+"kure": [
+"天応",
+"呉ポートピア"
+]
+},
+"elev": 1.9,
+"elevTg": 6.0,
+"dh": -4.1,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/10_vol_133/location/index.html",
+"title": "JR西日本 Blue Signal 原風景を往く 呉線 三原〜海田市"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%A4%A9%E5%BF%9C%E3%80%9C%E5%91%89%E3%83%9D%E3%83%BC%E3%83%88%E3%83%94%E3%82%A2%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%A4%A9%E5%BF%9C%E3%80%9C%E5%91%89%E3%83%9D%E3%83%BC%E3%83%88%E3%83%94%E3%82%A2"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%A4%A9%E5%BF%9C%E3%80%9C%E5%91%89%E3%83%9D%E3%83%BC%E3%83%88%E3%83%94%E3%82%A2%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-koyaura-mizushiri",
+"zh": "小屋浦〜水尻 海岸",
+"ja": "小屋浦〜水尻",
+"lines": [
+"kure"
+],
+"th": [
+"sea",
+"sun"
+],
+"f": "24–70mm",
+"note": "呉線最貼近海面的區間之一，西向夕陽。候選機位。",
+"rule": "國道 31 號路肩窄。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（小屋浦〜水尻）於軌道旁 40m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"小屋浦",
+"水尻"
+],
+"ph": [
+34.309717,
+132.498465
+],
+"tg": [
+34.309902,
+132.498839
+],
+"brg": 59.1,
+"dist": 40,
+"kms": {
+"kure": 77.893
+},
+"adj": {
+"kure": [
+"小屋浦",
+"水尻"
+]
+},
+"elev": 5.6,
+"elevTg": 4.8,
+"dh": 0.8,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/10_vol_133/location/index.html",
+"title": "JR西日本 Blue Signal 原風景を往く 呉線 三原〜海田市"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%B0%8F%E5%B1%8B%E6%B5%A6%E3%80%9C%E6%B0%B4%E5%B0%BB%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%B0%8F%E5%B1%8B%E6%B5%A6%E3%80%9C%E6%B0%B4%E5%B0%BB"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%B0%8F%E5%B1%8B%E6%B5%A6%E3%80%9C%E6%B0%B4%E5%B0%BB%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-haigamine",
+"zh": "灰峰 展望台（吳市夜景）",
+"ja": "灰ヶ峰展望台",
+"lines": [
+"kure"
+],
+"th": [
+"high",
+"night",
+"town"
+],
+"f": "24–70mm／70–200mm",
+"note": "官方作品：灰峰（標高 737m）吳市夜景。列車光軌需長曝光，可見性為候選。",
+"rule": "夜間山路注意野生動物。",
+"park": "灰ヶ峰 山頂停車場",
+"conf": "C",
+"coordNote": "座標為推定，需現場確認。",
+"ph": [
+34.2753,
+132.5872
+],
+"tg": [
+34.242735,
+132.560439
+],
+"brg": 214.2,
+"dist": 4377,
+"kms": {
+"kure": 66.475
+},
+"adj": {
+"kure": [
+"安芸阿賀",
+"呉"
+]
+},
+"elev": 565.6,
+"elevTg": 5.0,
+"dh": 560.6,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/26_vol_208/area/",
+"title": "JR西日本 Blue Signal 沿線点描 呉線 三原〜呉（含 etSETOra 安芸幸崎〜忠海 作品）"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E7%81%B0%E3%83%B6%E5%B3%B0%E5%B1%95%E6%9C%9B%E5%8F%B0%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E7%81%B0%E3%83%B6%E5%B3%B0%E5%B1%95%E6%9C%9B%E5%8F%B0"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E7%81%B0%E3%83%B6%E5%B3%B0%E5%B1%95%E6%9C%9B%E5%8F%B0%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "hb-gokei-hiwa",
+"zh": "豪溪〜日羽 高梁川溪谷",
+"ja": "豪渓〜日羽",
+"lines": [
+"hakubi"
+],
+"th": [
+"river",
+"mtn",
+"curve"
+],
+"f": "70–200mm",
+"note": "伯備線沿高梁川溪谷，國道 180 號對岸可拍特急やくも（273 系）。候選機位。",
+"rule": "國道 180 號路肩窄，勿路邊停車。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（豪渓〜日羽）於軌道旁 120m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"豪渓",
+"日羽"
+],
+"ph": [
+34.710562,
+133.708437
+],
+"tg": [
+34.709765,
+133.707552
+],
+"brg": 222.4,
+"dist": 120,
+"kms": {
+"hakubi": 16.106
+},
+"adj": {
+"hakubi": [
+"豪渓",
+"日羽"
+]
+},
+"elev": 124.8,
+"elevTg": 30.0,
+"dh": 94.8,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/26_vol_209/area/",
+"title": "JR西日本 Blue Signal 沿線点描 伯備線 倉敷〜新見（第2高梁川橋梁、井倉峡 作品）"
+},
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/14_vol_156/area/",
+"title": "JR西日本 Blue Signal 沿線点描 伯備線 倉敷〜新見"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E8%B1%AA%E6%B8%93%E3%80%9C%E6%97%A5%E7%BE%BD%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E8%B1%AA%E6%B8%93%E3%80%9C%E6%97%A5%E7%BE%BD"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E8%B1%AA%E6%B8%93%E3%80%9C%E6%97%A5%E7%BE%BD%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "hb-minagi",
+"zh": "美袋站附近 高梁川",
+"ja": "美袋駅付近",
+"lines": [
+"hakubi"
+],
+"th": [
+"river",
+"mtn"
+],
+"f": "70–200mm",
+"note": "官方作品：美袋附近高梁川與鐵道並行。候選機位。",
+"rule": "同上。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（日羽〜美袋）於軌道旁 120m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"日羽",
+"美袋"
+],
+"ph": [
+34.723023,
+133.666711
+],
+"tg": [
+34.721944,
+133.666727
+],
+"brg": 179.3,
+"dist": 120,
+"kms": {
+"hakubi": 20.316
+},
+"adj": {
+"hakubi": [
+"日羽",
+"美袋"
+]
+},
+"elev": 107.2,
+"elevTg": 78.9,
+"dh": 28.3,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/26_vol_209/area/",
+"title": "JR西日本 Blue Signal 沿線点描 伯備線 倉敷〜新見（第2高梁川橋梁、井倉峡 作品）"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E7%BE%8E%E8%A2%8B%E9%A7%85%E4%BB%98%E8%BF%91%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E7%BE%8E%E8%A2%8B%E9%A7%85%E4%BB%98%E8%BF%91"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E7%BE%8E%E8%A2%8B%E9%A7%85%E4%BB%98%E8%BF%91%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "hb-takahashi-gagyu",
+"zh": "備中高梁〜木野山 臥牛山麓",
+"ja": "備中高梁〜木野山",
+"lines": [
+"hakubi"
+],
+"th": [
+"mtn",
+"river",
+"town"
+],
+"f": "70–200mm",
+"note": "官方作品：列車駛過高梁市區後沿臥牛山麓行進。候選機位。",
+"rule": "市區道路。",
+"park": "備中高梁站周邊",
+"conf": "C",
+"coordNote": "候選：依來源區間（備中高梁〜木野山）於軌道旁 100m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"備中高梁",
+"木野山"
+],
+"ph": [
+34.804198,
+133.615901
+],
+"tg": [
+34.804251,
+133.616995
+],
+"brg": 86.6,
+"dist": 100,
+"kms": {
+"hakubi": 34.146
+},
+"adj": {
+"hakubi": [
+"備中高梁",
+"木野山"
+]
+},
+"elev": 64.0,
+"elevTg": 76.1,
+"dh": -12.1,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/14_vol_156/area/",
+"title": "JR西日本 Blue Signal 沿線点描 伯備線 倉敷〜新見"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%82%99%E4%B8%AD%E9%AB%98%E6%A2%81%E3%80%9C%E6%9C%A8%E9%87%8E%E5%B1%B1%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%82%99%E4%B8%AD%E9%AB%98%E6%A2%81%E3%80%9C%E6%9C%A8%E9%87%8E%E5%B1%B1"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%82%99%E4%B8%AD%E9%AB%98%E6%A2%81%E3%80%9C%E6%9C%A8%E9%87%8E%E5%B1%B1%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "hb-2nd-takahashi-br",
+"zh": "第 2 高梁川橋梁（倒影）",
+"ja": "第2高梁川橋りょう",
+"lines": [
+"hakubi"
+],
+"th": [
+"brg",
+"river",
+"mtn"
+],
+"f": "70–200mm",
+"note": "官方作品：特急やくも駛過橋梁，車身倒映在河面。無風的清晨倒影較佳。攝影者位置為候選。",
+"rule": "河岸地形，勿進入私有農地。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（木野山〜備中川面）於軌道旁 150m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"木野山",
+"備中川面"
+],
+"ph": [
+34.838387,
+133.601077
+],
+"tg": [
+34.837176,
+133.600352
+],
+"brg": 206.2,
+"dist": 150,
+"kms": {
+"hakubi": 38.96
+},
+"adj": {
+"hakubi": [
+"木野山",
+"備中川面"
+]
+},
+"elev": 132.2,
+"elevTg": 91.8,
+"dh": 40.4,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/26_vol_209/area/",
+"title": "JR西日本 Blue Signal 沿線点描 伯備線 倉敷〜新見（第2高梁川橋梁、井倉峡 作品）"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E7%AC%AC2%E9%AB%98%E6%A2%81%E5%B7%9D%E6%A9%8B%E3%82%8A%E3%82%87%E3%81%86%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E7%AC%AC2%E9%AB%98%E6%A2%81%E5%B7%9D%E6%A9%8B%E3%82%8A%E3%82%87%E3%81%86"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E7%AC%AC2%E9%AB%98%E6%A2%81%E5%B7%9D%E6%A9%8B%E3%82%8A%E3%82%87%E3%81%86%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "hb-hokoku-station",
+"zh": "方谷站（木造站舍＋列車交會）",
+"ja": "方谷駅",
+"lines": [
+"hakubi"
+],
+"th": [
+"town",
+"mtn"
+],
+"f": "24–70mm",
+"note": "官方介紹：瓦屋頂木造站舍，為登錄有形文化財，列車在此交會。",
+"rule": "車站內勿越線；拍攝請在月台或公共道路。",
+"park": "方谷站前（小）",
+"conf": "C",
+"coordNote": "候選：依來源區間（備中川面〜方谷）於軌道旁 60m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"備中川面",
+"方谷"
+],
+"ph": [
+34.877239,
+133.55958
+],
+"tg": [
+34.876728,
+133.559372
+],
+"brg": 198.5,
+"dist": 60,
+"kms": {
+"hakubi": 45.389
+},
+"adj": {
+"hakubi": [
+"備中川面",
+"方谷"
+]
+},
+"elev": 166.5,
+"elevTg": 112.9,
+"dh": 53.6,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/26_vol_209/area/",
+"title": "JR西日本 Blue Signal 沿線点描 伯備線 倉敷〜新見（第2高梁川橋梁、井倉峡 作品）"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E6%96%B9%E8%B0%B7%E9%A7%85%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E6%96%B9%E8%B0%B7%E9%A7%85"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E6%96%B9%E8%B0%B7%E9%A7%85%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "hb-ikura",
+"zh": "方谷〜井倉 井倉峽",
+"ja": "井倉峡",
+"lines": [
+"hakubi"
+],
+"th": [
+"mtn",
+"river"
+],
+"f": "16–35mm／70–200mm",
+"note": "官方作品：特急やくも行駛於石灰岩地形的井倉峽附近（絕壁高約 240m）。井倉洞停車場一帶為候選。",
+"rule": "井倉洞營業時間外停車場可能關閉。",
+"park": "井倉洞 停車場",
+"conf": "C",
+"coordNote": "候選：依來源區間（方谷〜井倉）於軌道旁 130m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"方谷",
+"井倉"
+],
+"ph": [
+34.919486,
+133.521544
+],
+"tg": [
+34.920483,
+133.522289
+],
+"brg": 31.5,
+"dist": 130,
+"kms": {
+"hakubi": 51.869
+},
+"adj": {
+"hakubi": [
+"方谷",
+"井倉"
+]
+},
+"elev": 164.0,
+"elevTg": 142.2,
+"dh": 21.8,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/26_vol_209/area/",
+"title": "JR西日本 Blue Signal 沿線点描 伯備線 倉敷〜新見（第2高梁川橋梁、井倉峡 作品）"
+},
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/14_vol_156/area/",
+"title": "JR西日本 Blue Signal 沿線点描 伯備線 倉敷〜新見"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E4%BA%95%E5%80%89%E5%B3%A1%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E4%BA%95%E5%80%89%E5%B3%A1"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E4%BA%95%E5%80%89%E5%B3%A1%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "hb-ishiga",
+"zh": "井倉〜石蟹 高梁川上游鐵橋",
+"ja": "井倉〜石蟹",
+"lines": [
+"hakubi"
+],
+"th": [
+"brg",
+"river",
+"mtn"
+],
+"f": "70–200mm",
+"note": "官方作品：列車駛過中國山地高梁川上游。候選機位。",
+"rule": "國道 180 號。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（井倉〜石蟹）於軌道旁 120m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"井倉",
+"石蟹"
+],
+"ph": [
+34.941537,
+133.496675
+],
+"tg": [
+34.940626,
+133.495968
+],
+"brg": 212.5,
+"dist": 120,
+"kms": {
+"hakubi": 55.719
+},
+"adj": {
+"hakubi": [
+"井倉",
+"石蟹"
+]
+},
+"elev": 235.1,
+"elevTg": 234.5,
+"dh": 0.6,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/14_vol_156/area/",
+"title": "JR西日本 Blue Signal 沿線点描 伯備線 倉敷〜新見"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E4%BA%95%E5%80%89%E3%80%9C%E7%9F%B3%E8%9F%B9%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E4%BA%95%E5%80%89%E3%80%9C%E7%9F%B3%E8%9F%B9"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E4%BA%95%E5%80%89%E3%80%9C%E7%9F%B3%E8%9F%B9%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "st-washu-summit",
+"zh": "鷲羽山 山頂（鍾秀峰）",
+"ja": "鷲羽山 山頂（鍾秀峰）",
+"lines": [
+"seto"
+],
+"th": [
+"high",
+"brg",
+"isl",
+"sea",
+"sun"
+],
+"f": "16–35mm／70–200mm",
+"note": "海拔 133m，360 度眺望瀨戶大橋全景，下層為鐵道（マリンライナー、南風、しおかぜ）。夕景橋梁剪影為推薦題材。座標取自 OSM。",
+"rule": "國立公園內，禁止無人機；步道約 10 分。",
+"park": "鷲羽山 第二展望台停車場（免費，約 366 台）",
+"conf": "B",
+"coordNote": "攝影者位置取自 鷲羽山山頂 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.43627,
+133.81044
+],
+"tg": [
+34.425643,
+133.804598
+],
+"brg": 204.4,
+"dist": 1297,
+"kms": {
+"seto": 31.915
+},
+"adj": {
+"seto": [
+"児島",
+"宇多津"
+]
+},
+"elev": 132.7,
+"elevTg": 15.1,
+"dh": 117.6,
+"src": [
+{
+"url": "https://www.okayama-kanko.jp/okatabi/191/page",
+"title": "岡山観光WEB 鷲羽山・下津井の絶景撮影スポット10選"
+},
+{
+"url": "https://www.minnacamera.com/spots/2371",
+"title": "みんなのカメラ 鷲羽山 撮影スポット（停車場 366 台）"
+},
+{
+"url": "https://www.minnacamera.com/spots/2364",
+"title": "みんなのカメラ 瀬戸大橋 撮影スポット"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E9%B7%B2%E7%BE%BD%E5%B1%B1%20%E5%B1%B1%E9%A0%82%EF%BC%88%E9%8D%BE%E7%A7%80%E5%B3%B0%EF%BC%89%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E9%B7%B2%E7%BE%BD%E5%B1%B1%20%E5%B1%B1%E9%A0%82%EF%BC%88%E9%8D%BE%E7%A7%80%E5%B3%B0%EF%BC%89"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E9%B7%B2%E7%BE%BD%E5%B1%B1%20%E5%B1%B1%E9%A0%82%EF%BC%88%E9%8D%BE%E7%A7%80%E5%B3%B0%EF%BC%89%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "st-washu-2nd",
+"zh": "鷲羽山 第二展望台",
+"ja": "鷲羽山 第二展望台",
+"lines": [
+"seto"
+],
+"th": [
+"high",
+"brg",
+"isl",
+"sea"
+],
+"f": "24–70mm／70–200mm",
+"note": "鷲羽山レストハウス所在地，可望塩飽諸島與延伸至四國的瀨戶大橋。座標取自 OSM。",
+"rule": "同上。",
+"park": "鷲羽山 第二展望台停車場（免費）",
+"conf": "B",
+"coordNote": "攝影者位置取自 鷲羽山第二展望台 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.43385,
+133.81416
+],
+"tg": [
+34.426767,
+133.804887
+],
+"brg": 227.2,
+"dist": 1159,
+"kms": {
+"seto": 31.787
+},
+"adj": {
+"seto": [
+"児島",
+"宇多津"
+]
+},
+"elev": 79.0,
+"elevTg": 16.1,
+"dh": 62.9,
+"src": [
+{
+"url": "https://www.okayama-kanko.jp/okatabi/191/page",
+"title": "岡山観光WEB 鷲羽山・下津井の絶景撮影スポット10選"
+},
+{
+"url": "https://www.minnacamera.com/spots/2371",
+"title": "みんなのカメラ 鷲羽山 撮影スポット（停車場 366 台）"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E9%B7%B2%E7%BE%BD%E5%B1%B1%20%E7%AC%AC%E4%BA%8C%E5%B1%95%E6%9C%9B%E5%8F%B0%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E9%B7%B2%E7%BE%BD%E5%B1%B1%20%E7%AC%AC%E4%BA%8C%E5%B1%95%E6%9C%9B%E5%8F%B0"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E9%B7%B2%E7%BE%BD%E5%B1%B1%20%E7%AC%AC%E4%BA%8C%E5%B1%95%E6%9C%9B%E5%8F%B0%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "st-washu-azumaya",
+"zh": "鷲羽山 涼亭展望台（下津井瀨戶大橋正上方）",
+"ja": "鷲羽山 東屋展望台",
+"lines": [
+"seto"
+],
+"th": [
+"high",
+"brg",
+"sea"
+],
+"f": "16–35mm／24–70mm",
+"note": "可從正上方俯瞰下津井瀨戶大橋，近距離看列車在橋下層通過。座標取自 OSM。",
+"rule": "步道陡峭。",
+"park": "鷲羽山 第二展望台停車場",
+"conf": "B",
+"coordNote": "攝影者位置取自 東屋展望台 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.4382,
+133.80787
+],
+"tg": [
+34.434438,
+133.806856
+],
+"brg": 192.5,
+"dist": 429,
+"kms": {
+"seto": 30.915
+},
+"adj": {
+"seto": [
+"児島",
+"宇多津"
+]
+},
+"elev": 91.6,
+"elevTg": null,
+"dh": null,
+"src": [
+{
+"url": "https://www.okayama-kanko.jp/okatabi/191/page",
+"title": "岡山観光WEB 鷲羽山・下津井の絶景撮影スポット10選"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E9%B7%B2%E7%BE%BD%E5%B1%B1%20%E6%9D%B1%E5%B1%8B%E5%B1%95%E6%9C%9B%E5%8F%B0%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E9%B7%B2%E7%BE%BD%E5%B1%B1%20%E6%9D%B1%E5%B1%8B%E5%B1%95%E6%9C%9B%E5%8F%B0"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E9%B7%B2%E7%BE%BD%E5%B1%B1%20%E6%9D%B1%E5%B1%8B%E5%B1%95%E6%9C%9B%E5%8F%B0%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "st-washu-ipponmatsu",
+"zh": "鷲羽山 一本松展望台",
+"ja": "一本松展望台",
+"lines": [
+"seto"
+],
+"th": [
+"high",
+"brg",
+"sea",
+"sun"
+],
+"f": "24–70mm／70–200mm",
+"note": "鷲羽山西側展望點，面向下津井瀨戶大橋，傍晚順光〜側光。座標取自 OSM。",
+"rule": "同上。",
+"park": "鷲羽山 第二展望台停車場",
+"conf": "B",
+"coordNote": "攝影者位置取自 一本松展望台 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.43788,
+133.80834
+],
+"tg": [
+34.433253,
+133.806552
+],
+"brg": 197.7,
+"dist": 540,
+"kms": {
+"seto": 31.05
+},
+"adj": {
+"seto": [
+"児島",
+"宇多津"
+]
+},
+"elev": 96.7,
+"elevTg": null,
+"dh": null,
+"src": [
+{
+"url": "https://www.okayama-kanko.jp/okatabi/191/page",
+"title": "岡山観光WEB 鷲羽山・下津井の絶景撮影スポット10選"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E4%B8%80%E6%9C%AC%E6%9D%BE%E5%B1%95%E6%9C%9B%E5%8F%B0%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E4%B8%80%E6%9C%AC%E6%9D%BE%E5%B1%95%E6%9C%9B%E5%8F%B0"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E4%B8%80%E6%9C%AC%E6%9D%BE%E5%B1%95%E6%9C%9B%E5%8F%B0%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "st-shimotsui-gion",
+"zh": "下津井 祇園神社（大橋＋漁港）",
+"ja": "祇園神社（下津井）",
+"lines": [
+"seto"
+],
+"th": [
+"brg",
+"town",
+"sea"
+],
+"f": "24–70mm／70–200mm",
+"note": "官方觀光網站：海拔 22m 小岬上，可一覽瀨戶大橋與下津井地區。",
+"rule": "神社境內禮儀。",
+"park": "下津井 漁港周邊（未查證）",
+"conf": "B",
+"coordNote": "攝影者位置取自 祇園神社 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.43714,
+133.7949
+],
+"tg": [
+34.432919,
+133.806466
+],
+"brg": 113.9,
+"dist": 1160,
+"kms": {
+"seto": 31.088
+},
+"adj": {
+"seto": [
+"児島",
+"宇多津"
+]
+},
+"elev": 21.9,
+"elevTg": null,
+"dh": null,
+"src": [
+{
+"url": "https://www.okayama-kanko.jp/okatabi/191/page",
+"title": "岡山観光WEB 鷲羽山・下津井の絶景撮影スポット10選"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E7%A5%87%E5%9C%92%E7%A5%9E%E7%A4%BE%EF%BC%88%E4%B8%8B%E6%B4%A5%E4%BA%95%EF%BC%89%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E7%A5%87%E5%9C%92%E7%A5%9E%E7%A4%BE%EF%BC%88%E4%B8%8B%E6%B4%A5%E4%BA%95%EF%BC%89"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E7%A5%87%E5%9C%92%E7%A5%9E%E7%A4%BE%EF%BC%88%E4%B8%8B%E6%B4%A5%E4%BA%95%EF%BC%89%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "st-tatoura",
+"zh": "田土浦公園（橋下仰拍）",
+"ja": "田土浦公園",
+"lines": [
+"seto"
+],
+"th": [
+"brg",
+"sea"
+],
+"f": "16–35mm",
+"note": "官方觀光網站：海邊公園，可從橋下仰望瀨戶大橋，列車通過時有聲響。",
+"rule": "公園開放時間內。",
+"park": "田土浦公園 停車場",
+"conf": "C",
+"coordNote": "座標為推定，需現場確認。",
+"ph": [
+34.4395,
+133.818
+],
+"tg": [
+34.437446,
+133.807629
+],
+"brg": 256.5,
+"dist": 978,
+"kms": {
+"seto": 30.573
+},
+"adj": {
+"seto": [
+"児島",
+"宇多津"
+]
+},
+"elev": null,
+"elevTg": 48.0,
+"dh": null,
+"src": [
+{
+"url": "https://www.okayama-kanko.jp/okatabi/191/page",
+"title": "岡山観光WEB 鷲羽山・下津井の絶景撮影スポット10選"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E7%94%B0%E5%9C%9F%E6%B5%A6%E5%85%AC%E5%9C%92%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E7%94%B0%E5%9C%9F%E6%B5%A6%E5%85%AC%E5%9C%92"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E7%94%B0%E5%9C%9F%E6%B5%A6%E5%85%AC%E5%9C%92%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "st-yoshima",
+"zh": "與島 PA（瀨戶大橋中段）",
+"ja": "与島パーキングエリア",
+"lines": [
+"seto"
+],
+"th": [
+"brg",
+"isl",
+"sea",
+"sun"
+],
+"f": "16–35mm／70–200mm",
+"note": "瀨戶中央自動車道上的 PA，只能經高速公路進出（自駕適用）。可看到上下兩層的橋梁與列車。座標為推定。",
+"rule": "高速公路設施，僅限停車場範圍內拍攝。",
+"park": "与島 PA 停車場",
+"conf": "B",
+"coordNote": "攝影者位置取自 与島PA (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.3884,
+133.81647
+],
+"tg": [
+34.392225,
+133.813948
+],
+"brg": 331.5,
+"dist": 484,
+"kms": {
+"seto": 35.805
+},
+"adj": {
+"seto": [
+"児島",
+"宇多津"
+]
+},
+"elev": 16.0,
+"elevTg": 15.4,
+"dh": 0.6,
+"src": [
+{
+"url": "https://www.minnacamera.com/spots/2364",
+"title": "みんなのカメラ 瀬戸大橋 撮影スポット"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E4%B8%8E%E5%B3%B6%E3%83%91%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%A8%E3%83%AA%E3%82%A2%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E4%B8%8E%E5%B3%B6%E3%83%91%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%A8%E3%83%AA%E3%82%A2"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E4%B8%8E%E5%B3%B6%E3%83%91%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%A8%E3%83%AA%E3%82%A2%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kb-kibitsu",
+"zh": "吉備津〜備中高松 田園",
+"ja": "吉備津〜備中高松",
+"lines": [
+"kibi"
+],
+"th": [
+"mtn",
+"town"
+],
+"f": "70–200mm",
+"note": "吉備路田園區間（桃太郎線）。目前無時刻資料，僅顯示機位。候選機位。",
+"rule": "農地為私有地，勿踩入田埂。",
+"park": "吉備津神社 停車場",
+"conf": "C",
+"coordNote": "候選：依來源區間（吉備津〜備中高松）於軌道旁 120m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"吉備津",
+"備中高松"
+],
+"ph": [
+34.677332,
+133.833268
+],
+"tg": [
+34.678077,
+133.834217
+],
+"brg": 46.3,
+"dist": 120,
+"kms": {
+"kibi": 9.55
+},
+"adj": {
+"kibi": [
+"吉備津",
+"備中高松"
+]
+},
+"elev": 4.6,
+"elevTg": 5.0,
+"dh": -0.4,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/26_vol_209/area/",
+"title": "JR西日本 Blue Signal 沿線点描 伯備線 倉敷〜新見（第2高梁川橋梁、井倉峡 作品）"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%90%89%E5%82%99%E6%B4%A5%E3%80%9C%E5%82%99%E4%B8%AD%E9%AB%98%E6%9D%BE%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%90%89%E5%82%99%E6%B4%A5%E3%80%9C%E5%82%99%E4%B8%AD%E9%AB%98%E6%9D%BE"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%90%89%E5%82%99%E6%B4%A5%E3%80%9C%E5%82%99%E4%B8%AD%E9%AB%98%E6%9D%BE%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kb-ashimori",
+"zh": "足守〜服部 田園",
+"ja": "足守〜服部",
+"lines": [
+"kibi"
+],
+"th": [
+"mtn"
+],
+"f": "70–200mm",
+"note": "候選機位，無時刻資料。",
+"rule": "同上。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（足守〜服部）於軌道旁 120m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"足守",
+"服部"
+],
+"ph": [
+34.697818,
+133.789778
+],
+"tg": [
+34.696766,
+133.789482
+],
+"brg": 193.1,
+"dist": 120,
+"kms": {
+"kibi": 14.68
+},
+"adj": {
+"kibi": [
+"足守",
+"服部"
+]
+},
+"elev": 7.7,
+"elevTg": 8.9,
+"dh": -1.2,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/26_vol_209/area/",
+"title": "JR西日本 Blue Signal 沿線点描 伯備線 倉敷〜新見（第2高梁川橋梁、井倉峡 作品）"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E8%B6%B3%E5%AE%88%E3%80%9C%E6%9C%8D%E9%83%A8%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E8%B6%B3%E5%AE%88%E3%80%9C%E6%9C%8D%E9%83%A8"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E8%B6%B3%E5%AE%88%E3%80%9C%E6%9C%8D%E9%83%A8%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "mz-kyujomae",
+"zh": "水島臨海鐵道 高架區間（球場前）",
+"ja": "水島臨海鉄道 球場前付近",
+"lines": [
+"mizushima"
+],
+"th": [
+"town"
+],
+"f": "70–200mm",
+"note": "水島臨海鐵道旅客線與貨物列車。無公開完整時刻資料於本網站，請以官方時刻表為準。候選機位。",
+"rule": "市區道路。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（倉敷市〜球場前）於軌道旁 60m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"倉敷市",
+"球場前"
+],
+"ph": [
+34.594459,
+133.755481
+],
+"tg": [
+34.594928,
+133.755157
+],
+"brg": 330.3,
+"dist": 60,
+"kms": {
+"mizushima": 1.034
+},
+"adj": {
+"mizushima": [
+"倉敷市",
+"球場前"
+]
+},
+"elev": 3.2,
+"elevTg": 4.1,
+"dh": -0.9,
+"src": [],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E6%B0%B4%E5%B3%B6%E8%87%A8%E6%B5%B7%E9%89%84%E9%81%93%20%E7%90%83%E5%A0%B4%E5%89%8D%E4%BB%98%E8%BF%91%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E6%B0%B4%E5%B3%B6%E8%87%A8%E6%B5%B7%E9%89%84%E9%81%93%20%E7%90%83%E5%A0%B4%E5%89%8D%E4%BB%98%E8%BF%91"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E6%B0%B4%E5%B3%B6%E8%87%A8%E6%B5%B7%E9%89%84%E9%81%93%20%E7%90%83%E5%A0%B4%E5%89%8D%E4%BB%98%E8%BF%91%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "mz-mizushima",
+"zh": "水島工業地帶夜景（貨物）",
+"ja": "水島コンビナート",
+"lines": [
+"mizushima"
+],
+"th": [
+"night",
+"town"
+],
+"f": "70–200mm",
+"note": "官方介紹水島工業區夜景。貨物時刻不公開。候選。",
+"rule": "工廠區勿進入。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（常盤〜水島）於軌道旁 200m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"常盤",
+"水島"
+],
+"ph": [
+34.532105,
+133.740126
+],
+"tg": [
+34.53151,
+133.742187
+],
+"brg": 109.3,
+"dist": 200,
+"kms": {
+"mizushima": 8.917
+},
+"adj": {
+"mizushima": [
+"常盤",
+"水島"
+]
+},
+"elev": 1.0,
+"elevTg": 1.4,
+"dh": -0.4,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/19_vol_186/area/",
+"title": "JR西日本 Blue Signal 再訪！沿線点描 山陽本線 岡山〜三原"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E6%B0%B4%E5%B3%B6%E3%82%B3%E3%83%B3%E3%83%93%E3%83%8A%E3%83%BC%E3%83%88%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E6%B0%B4%E5%B3%B6%E3%82%B3%E3%83%B3%E3%83%93%E3%83%8A%E3%83%BC%E3%83%88"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E6%B0%B4%E5%B3%B6%E3%82%B3%E3%83%B3%E3%83%93%E3%83%8A%E3%83%BC%E3%83%88%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "ib-takahashi-br",
+"zh": "井原鐵道 高梁川橋梁（清音〜川邊宿）",
+"ja": "井原鉄道 高梁川橋梁",
+"lines": [
+"ibara"
+],
+"th": [
+"brg",
+"river"
+],
+"f": "70–200mm",
+"note": "井原鐵道從清音分歧後跨越高梁川的長橋。無時刻資料。候選機位。",
+"rule": "河堤道路。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（清音〜川辺宿）於軌道旁 150m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"清音",
+"川辺宿"
+],
+"ph": [
+34.631308,
+133.72958
+],
+"tg": [
+34.632516,
+133.72885
+],
+"brg": 333.6,
+"dist": 150,
+"kms": {
+"ibara": 1.255
+},
+"adj": {
+"ibara": [
+"清音",
+"川辺宿"
+]
+},
+"elev": 45.4,
+"elevTg": 15.6,
+"dh": 29.8,
+"src": [],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E4%BA%95%E5%8E%9F%E9%89%84%E9%81%93%20%E9%AB%98%E6%A2%81%E5%B7%9D%E6%A9%8B%E6%A2%81%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E4%BA%95%E5%8E%9F%E9%89%84%E9%81%93%20%E9%AB%98%E6%A2%81%E5%B7%9D%E6%A9%8B%E6%A2%81"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E4%BA%95%E5%8E%9F%E9%89%84%E9%81%93%20%E9%AB%98%E6%A2%81%E5%B7%9D%E6%A9%8B%E6%A2%81%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "ib-yakage",
+"zh": "矢掛 宿場町與高架",
+"ja": "矢掛駅付近",
+"lines": [
+"ibara"
+],
+"th": [
+"town",
+"mtn"
+],
+"f": "24–70mm／70–200mm",
+"note": "矢掛宿町並與井原鐵道高架。無時刻資料。候選。",
+"rule": "住宅區。",
+"park": "矢掛町 觀光停車場（未查證）",
+"conf": "C",
+"coordNote": "候選：依來源區間（三谷〜矢掛）於軌道旁 150m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"三谷",
+"矢掛"
+],
+"ph": [
+34.629702,
+133.596889
+],
+"tg": [
+34.628435,
+133.596328
+],
+"brg": 200.0,
+"dist": 150,
+"kms": {
+"ibara": 14.255
+},
+"adj": {
+"ibara": [
+"三谷",
+"矢掛"
+]
+},
+"elev": 33.3,
+"elevTg": 23.2,
+"dh": 10.1,
+"src": [],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E7%9F%A2%E6%8E%9B%E9%A7%85%E4%BB%98%E8%BF%91%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E7%9F%A2%E6%8E%9B%E9%A7%85%E4%BB%98%E8%BF%91"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E7%9F%A2%E6%8E%9B%E9%A7%85%E4%BB%98%E8%BF%91%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "ib-oda-river",
+"zh": "小田〜早雲の里荏原 小田川",
+"ja": "小田〜早雲の里荏原",
+"lines": [
+"ibara"
+],
+"th": [
+"river",
+"mtn"
+],
+"f": "70–200mm",
+"note": "沿小田川的高架區間。無時刻資料。候選。",
+"rule": "同上。",
+"park": "未查證",
+"conf": "C",
+"coordNote": "候選：依來源區間（小田〜早雲の里荏原）於軌道旁 150m 推定，已用國土地理院標高排除海面側；需以衛星圖與現場確認。",
+"between": [
+"小田",
+"早雲の里荏原"
+],
+"ph": [
+34.598753,
+133.52767
+],
+"tg": [
+34.60008,
+133.527371
+],
+"brg": 349.5,
+"dist": 150,
+"kms": {
+"ibara": 21.608
+},
+"adj": {
+"ibara": [
+"小田",
+"早雲の里荏原"
+]
+},
+"elev": 23.2,
+"elevTg": 34.4,
+"dh": -11.2,
+"src": [],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%B0%8F%E7%94%B0%E3%80%9C%E6%97%A9%E9%9B%B2%E3%81%AE%E9%87%8C%E8%8D%8F%E5%8E%9F%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%B0%8F%E7%94%B0%E3%80%9C%E6%97%A9%E9%9B%B2%E3%81%AE%E9%87%8C%E8%8D%8F%E5%8E%9F"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%B0%8F%E7%94%B0%E3%80%9C%E6%97%A9%E9%9B%B2%E3%81%AE%E9%87%8C%E8%8D%8F%E5%8E%9F%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "hd-dome",
+"zh": "原爆圓頂館前・相生橋（路面電車）",
+"ja": "原爆ドーム前・相生橋",
+"lines": [
+"hiroden"
+],
+"th": [
+"tram",
+"town"
+],
+"f": "24–70mm",
+"note": "路面電車與原爆圓頂館同框。廣島電鐵時刻未收錄，以班距約數分鐘為參考。",
+"rule": "人行道勿阻擋行人；尊重和平紀念設施。",
+"park": "周邊收費停車場",
+"conf": "B",
+"coordNote": "攝影者位置取自 相生橋 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.39609,
+132.45247
+],
+"tg": [
+34.396318,
+132.453164
+],
+"brg": 68.3,
+"dist": 69,
+"kms": {},
+"elev": 3.0,
+"elevTg": 6.2,
+"dh": -3.2,
+"src": [],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0%E5%89%8D%E3%83%BB%E7%9B%B8%E7%94%9F%E6%A9%8B%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0%E5%89%8D%E3%83%BB%E7%9B%B8%E7%94%9F%E6%A9%8B"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%8E%9F%E7%88%86%E3%83%89%E3%83%BC%E3%83%A0%E5%89%8D%E3%83%BB%E7%9B%B8%E7%94%9F%E6%A9%8B%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "hd-station",
+"zh": "廣島站 新站舍電車進站（駅前大橋線）",
+"ja": "広島駅 電停（駅ビル2階）",
+"lines": [
+"hiroden"
+],
+"th": [
+"tram",
+"town",
+"night"
+],
+"f": "16–35mm",
+"note": "2025 年起路面電車經駅前大橋直接進入廣島站大樓 2 樓。夜間燈光適合拍攝。座標為推定。",
+"rule": "車站設施內勿使用腳架。",
+"park": "廣島站周邊收費停車場",
+"conf": "C",
+"coordNote": "座標為推定，需現場確認。",
+"ph": [
+34.3965,
+132.474
+],
+"tg": [
+34.395608,
+132.4742
+],
+"brg": 169.5,
+"dist": 101,
+"kms": {},
+"elev": 4.0,
+"elevTg": 5.1,
+"dh": -1.1,
+"src": [],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%BA%83%E5%B3%B6%E9%A7%85%20%E9%9B%BB%E5%81%9C%EF%BC%88%E9%A7%85%E3%83%93%E3%83%AB2%E9%9A%8E%EF%BC%89%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%BA%83%E5%B3%B6%E9%A7%85%20%E9%9B%BB%E5%81%9C%EF%BC%88%E9%A7%85%E3%83%93%E3%83%AB2%E9%9A%8E%EF%BC%89"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%BA%83%E5%B3%B6%E9%A7%85%20%E9%9B%BB%E5%81%9C%EF%BC%88%E9%A7%85%E3%83%93%E3%83%AB2%E9%9A%8E%EF%BC%89%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "hd-kamiyacho",
+"zh": "紙屋町交叉口（多系統交會）",
+"ja": "紙屋町交差点",
+"lines": [
+"hiroden"
+],
+"th": [
+"tram",
+"town"
+],
+"f": "24–70mm",
+"note": "多條系統交會的交叉口，可拍各型電車。",
+"rule": "人行道。",
+"park": "周邊收費停車場",
+"conf": "C",
+"coordNote": "座標為推定，需現場確認。",
+"ph": [
+34.3955,
+132.457
+],
+"tg": [
+34.394991,
+132.457531
+],
+"brg": 139.3,
+"dist": 75,
+"kms": {},
+"elev": 2.4,
+"elevTg": 2.4,
+"dh": 0.0,
+"src": [],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E7%B4%99%E5%B1%8B%E7%94%BA%E4%BA%A4%E5%B7%AE%E7%82%B9%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E7%B4%99%E5%B1%8B%E7%94%BA%E4%BA%A4%E5%B7%AE%E7%82%B9"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E7%B4%99%E5%B1%8B%E7%94%BA%E4%BA%A4%E5%B7%AE%E7%82%B9%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "hd-jigozen",
+"zh": "宮島線 地御前沿海（宮島遠景）",
+"ja": "地御前付近",
+"lines": [
+"hiroden"
+],
+"th": [
+"tram",
+"sea",
+"isl",
+"sun"
+],
+"f": "70–200mm",
+"note": "廣電宮島線沿海區間，可納入宮島。座標為推定候選。",
+"rule": "宮島線為專用軌道，勿進入軌道。",
+"park": "未查證",
+"conf": "B",
+"coordNote": "攝影者位置取自 地御前神社 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.33633,
+132.31913
+],
+"tg": [
+34.335582,
+132.319482
+],
+"brg": 158.8,
+"dist": 89,
+"kms": {},
+"elev": 2.8,
+"elevTg": 3.4,
+"dh": -0.6,
+"src": [],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%9C%B0%E5%BE%A1%E5%89%8D%E4%BB%98%E8%BF%91%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%9C%B0%E5%BE%A1%E5%89%8D%E4%BB%98%E8%BF%91"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%9C%B0%E5%BE%A1%E5%89%8D%E4%BB%98%E8%BF%91%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-hachigamine",
+"zh": "鉢峰（尾道〜糸崎 沿海區間俯瞰）",
+"ja": "鉢ヶ峰",
+"lines": [
+"sanyo"
+],
+"th": [
+"high",
+"sea",
+"isl"
+],
+"f": "70–200mm／200–400mm",
+"note": "標高 429m，位於山陽本線尾道〜糸崎沿海區間南側上方。是否有展望空間與登山道狀況未查證，屬候選高處機位。",
+"rule": "山林可能為私有地，請走公開登山道。",
+"park": "未查證",
+"conf": "B",
+"coordNote": "攝影者位置取自 鉢ヶ峰 山頂 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.39274,
+133.12804
+],
+"tg": [
+34.389194,
+133.138375
+],
+"brg": 112.6,
+"dist": 1027,
+"kms": {
+"sanyo": 83.627
+},
+"adj": {
+"sanyo": [
+"尾道",
+"糸崎"
+]
+},
+"elev": 428.9,
+"elevTg": 6.2,
+"dh": 422.7,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_194/area/",
+"title": "JR西日本 Blue Signal 沿線点描 山陽本線 福山〜西条"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E9%89%A2%E3%83%B6%E5%B3%B0%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E9%89%A2%E3%83%B6%E5%B3%B0"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E9%89%A2%E3%83%B6%E5%B3%B0%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "sy-takami-mukaishima",
+"zh": "向島 高見山展望台（尾道水道對岸）",
+"ja": "高見山展望台",
+"lines": [
+"sanyo"
+],
+"th": [
+"high",
+"isl",
+"sea"
+],
+"f": "200–400mm（2× 增距）",
+"note": "向島最高點展望台（283m），主要眺望南側島嶼；北望尾道市街距離約 4km，列車僅能以超長焦小比例入鏡，為候選。",
+"rule": "山頂道路狹窄。",
+"park": "高見山 山頂停車場",
+"conf": "B",
+"coordNote": "攝影者位置取自 高見山展望台 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.36808,
+133.2071
+],
+"tg": [
+34.406845,
+133.197513
+],
+"brg": 348.5,
+"dist": 4399,
+"kms": {
+"sanyo": 77.789
+},
+"adj": {
+"sanyo": [
+"東尾道",
+"尾道"
+]
+},
+"elev": 280.7,
+"elevTg": 5.8,
+"dh": 274.9,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_194/area/",
+"title": "JR西日本 Blue Signal 沿線点描 山陽本線 福山〜西条"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E9%AB%98%E8%A6%8B%E5%B1%B1%E5%B1%95%E6%9C%9B%E5%8F%B0%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E9%AB%98%E8%A6%8B%E5%B1%B1%E5%B1%95%E6%9C%9B%E5%8F%B0"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E9%AB%98%E8%A6%8B%E5%B1%B1%E5%B1%95%E6%9C%9B%E5%8F%B0%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "st-yohashira",
+"zh": "下津井 四柱神社（大橋與町並俯瞰）",
+"ja": "四柱神社",
+"lines": [
+"seto"
+],
+"th": [
+"high",
+"brg",
+"town"
+],
+"f": "24–70mm／70–200mm",
+"note": "官方觀光網站：高台上的神社，需爬陡峭階梯，可俯瞰大橋與下津井町。",
+"rule": "神社境內禮儀；階梯陡。",
+"park": "下津井 周邊（未查證）",
+"conf": "B",
+"coordNote": "攝影者位置取自 四柱神社 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.43816,
+133.80089
+],
+"tg": [
+34.433481,
+133.806611
+],
+"brg": 134.8,
+"dist": 739,
+"kms": {
+"seto": 31.024
+},
+"adj": {
+"seto": [
+"児島",
+"宇多津"
+]
+},
+"elev": 25.3,
+"elevTg": null,
+"dh": null,
+"src": [
+{
+"url": "https://www.okayama-kanko.jp/okatabi/191/page",
+"title": "岡山観光WEB 鷲羽山・下津井の絶景撮影スポット10選"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E5%9B%9B%E6%9F%B1%E7%A5%9E%E7%A4%BE%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E5%9B%9B%E6%9F%B1%E7%A5%9E%E7%A4%BE"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E5%9B%9B%E6%9F%B1%E7%A5%9E%E7%A4%BE%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+},
+{
+"id": "kr-ryuo-mihara",
+"zh": "竜王山（三原・須波方面俯瞰）",
+"ja": "竜王山（三原）",
+"lines": [
+"kure"
+],
+"th": [
+"high",
+"isl",
+"sea",
+"sun"
+],
+"f": "70–200mm",
+"note": "筆影山南側的竜王山（445m），可俯看呉線三原〜須波海岸與島嶼。列車可見性為候選。",
+"rule": "山道狹窄。",
+"park": "竜王山 山頂停車場（未查證）",
+"conf": "B",
+"coordNote": "攝影者位置取自 竜王山 山頂 (OSM)；實際腳架位置需現場確認。",
+"ph": [
+34.36835,
+133.07262
+],
+"tg": [
+34.38394,
+133.072791
+],
+"brg": 0.5,
+"dist": 1734,
+"kms": {
+"kure": 2.648
+},
+"adj": {
+"kure": [
+"三原",
+"須波"
+]
+},
+"elev": 444.7,
+"elevTg": 6.8,
+"dh": 437.9,
+"src": [
+{
+"url": "https://www.westjr.co.jp/company/info/issue/bsignal/21_vol_193/area/",
+"title": "JR西日本 Blue Signal 沿線点描 呉線 三原〜呉"
+}
+],
+"search": [
+{
+"title": "Flickr 搜尋作例",
+"url": "https://www.flickr.com/search/?text=%E7%AB%9C%E7%8E%8B%E5%B1%B1%EF%BC%88%E4%B8%89%E5%8E%9F%EF%BC%89%20train"
+},
+{
+"title": "PhotoHito 搜尋作例",
+"url": "https://photohito.com/search/?q=%E7%AB%9C%E7%8E%8B%E5%B1%B1%EF%BC%88%E4%B8%89%E5%8E%9F%EF%BC%89"
+},
+{
+"title": "Google 圖片搜尋",
+"url": "https://www.google.com/search?tbm=isch&q=%E7%AB%9C%E7%8E%8B%E5%B1%B1%EF%BC%88%E4%B8%89%E5%8E%9F%EF%BC%89%20%E9%89%84%E9%81%93%20%E6%92%AE%E5%BD%B1"
+}
+],
+"checked": "2026-12-20"
+}
+]
+}
