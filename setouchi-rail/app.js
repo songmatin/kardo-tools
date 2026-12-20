@@ -52,7 +52,7 @@ const S = {
   fav: new Set(LS.get('fav', [])), done: new Set(LS.get('done', [])),
   sel: null, user: null, live: { by: {}, upd: null, ok: false, err: null, info: [] },
   manual: LS.get('manual', {}), reminders: LS.get('rem', []), horizon: {},
-  worker: LS.get('worker', CFG.workerUrl || ''), ttStatus: 'none', refDate: null
+  worker: LS.get('worker', '') || CFG.workerUrl || '', ttStatus: 'none', refDate: null
 };
 
 /* ---------- 線形工具 ---------- */
@@ -351,7 +351,8 @@ function frame() {
 function updateStatus() {
   const el = $('#status'); let c = 'none', t = '無時刻資料';
   if (S.tt) {
-    if (S.refDate !== S.date) { c = 'off'; t = `參考班表 ${dateLabel(S.refDate)}`; }
+    const liveOk = S.mode === 'live' && S.live.ok && Date.now() - S.live.upd < 120e3;
+    if (S.refDate !== S.date) { c = liveOk ? 'live' : 'off'; t = `參考班表 ${dateLabel(S.refDate)}${liveOk ? '＋JR 即時' : ''}`; }
     else if (S.mode === 'live' && S.live.ok && Date.now() - S.live.upd < 120e3) { c = 'live'; t = 'JR 即時修正'; }
     else if (S.ttStatus === 'cache') { c = 'off'; t = '離線快取・推算'; }
     else { c = 'est'; t = '時刻表推算'; }

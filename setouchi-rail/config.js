@@ -5,6 +5,6 @@ window.SETO_CFG = {
   googleKey: 'AIzaSyC6FIbAT7mT9sUY3W8H4VwMtQfGXURzu00',
   // JR 西日本列車走行位置代理（Cloudflare Worker，見 worker/jr-proxy.js）。留空時只顯示時刻表推算。
   // 也可在網站「設定」頁輸入，存在本機瀏覽器。
-  workerUrl: '',
-  dataVersion: '2026-12-20c'
+  workerUrl: 'https://jr-proxy.songmatin-2e5.workers.dev',
+  dataVersion: '2026-12-21a'
 };
