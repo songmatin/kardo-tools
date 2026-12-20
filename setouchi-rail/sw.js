@@ -1,5 +1,5 @@
 // 瀨戶內鉄景 離線快取（範圍僅限 /setouchi-rail/）
-const V = 'seto-v2';
+const V = 'seto-v3';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'config.js', 'manifest.webmanifest', 'icon.svg',
   'vendor/leaflet.js', 'vendor/leaflet.css', 'vendor/suncalc.js', 'vendor/Leaflet.GoogleMutant.js',
   'data/lines.json', 'data/spots.json', 'data/parking.json', 'data/timetable.enc.json'];

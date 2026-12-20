@@ -288,7 +288,8 @@ function drawTrains() {
     const pp = posAtKm(tr.line, ps.k); if (!pp || (!b.contains(pp.p) && S.follow !== tr)) continue;
     const key = tr.no + tr.line; seen.add(key);
     const dl = delayOf(tr), col = TYPE_C[tr.type] || '#444';
-    const html = `<div class="train-ico ${dl.src}" style="background:${col}">${esc(tr.no)}${dl.d ? ' +' + dl.d : ''}</div>`;
+    const lab = map.getZoom() >= 12 || S.follow === tr ? `<span class="tlab">${esc(tr.no)}${dl.d ? ' +' + dl.d : ''}</span>` : '';
+    const html = `<div class="tdot ${dl.src}${S.follow === tr ? ' fol' : ''}" style="--c:${col}">${lab}</div>`;
     let m = trainMarkers.get(key);
     if (!m) { m = L.marker(pp.p, { icon: L.divIcon({ className: '', html, iconSize: [0,0] }), keyboard: false }); m.on('click', () => showTrain(tr)); m.addTo(trainLayer); trainMarkers.set(key, m); m._h = html; }
     if (S.follow === tr) map.panTo(pp.p, { animate: false });
@@ -688,6 +689,7 @@ function layoutBar() { document.documentElement.style.setProperty('--barh', $('#
 function bindUI() {
   $('#tabs').onclick = e => { const b = e.target.closest('button'); if (b) { showTab(b.dataset.tab); openSheet('mid'); } };
   $('#spotList').onclick = e => { const c = e.target.closest('[data-id]'); if (c) selectSpot(S.spots.find(s => s.id === c.dataset.id)); };
+  map.on('zoomend', drawTrains);
   $('#v-best').onclick = e => { const c = e.target.closest('[data-id]'); if (c) selectSpot(S.spots.find(s => s.id === c.dataset.id)); };
   ['#q', '#favOnly', '#hideDone', '#sortNear'].forEach(s => $(s).addEventListener('input', renderList));
   $('#dateSel').onchange = e => setDate(e.target.value);

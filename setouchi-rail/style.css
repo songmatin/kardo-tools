@@ -76,3 +76,8 @@ input[type=text],input[type=password],input[type=number],input[type=url]{width:1
   .fab{bottom:calc(var(--ph,42vh) + 12px)}
 }
 @media (prefers-reduced-motion:reduce){#panel{transition:none}}
+
+.tdot{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--c);border:2px solid #fff;box-shadow:0 0 0 1px #0005,0 1px 3px #0006;cursor:pointer}
+.tdot.live{box-shadow:0 0 0 2px #1b8a4b,0 1px 3px #0006}.tdot.man{box-shadow:0 0 0 2px var(--warn)}
+.tdot.fol{width:18px;height:18px;margin:-9px 0 0 -9px;box-shadow:0 0 0 3px #d6336c}
+.tdot .tlab{position:absolute;left:12px;top:-4px;white-space:nowrap;font:600 10px/14px sans-serif;color:#111;background:#ffffffd9;border-radius:3px;padding:0 3px;pointer-events:none}
